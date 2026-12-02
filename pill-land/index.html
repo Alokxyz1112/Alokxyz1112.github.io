@@ -22,47 +22,79 @@
 <link rel="manifest" href="site.webmanifest?v=1">
 <link rel="preload" href="../assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/base.css?v=2">
-<link rel="stylesheet" href="../assets/css/pill.css?v=2">
+<link rel="stylesheet" href="../assets/css/base.css?v=3">
+<link rel="stylesheet" href="../assets/css/dock.css?v=1">
+<link rel="stylesheet" href="../assets/css/pill.css?v=3">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="bar" id="bar">
-  <div class="bar-in">
-    <a class="back" href="../#pill-land"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg><span>Yadav Alok</span></a>
-    <a class="wordmark" href="#top" aria-label="Pill Land, back to top"><img class="pl-logo" src="../assets/work/pill/logo-64.png" srcset="../assets/work/pill/logo-64.png 1x, ../assets/work/pill/logo-192.png 2x" width="32" height="32" alt="">Pill Land</a>
-    <nav aria-label="Page">
-      <a href="#states">States</a>
-      <a href="#modules">Modules</a>
-      <a href="#input">Input</a>
-      <a href="#spec">Spec</a>
-    </nav>
-    <a class="bar-cta" href="https://apps.microsoft.com/detail/9NPP7XF5Q45S" target="_blank" rel="noopener">Get it</a>
-  </div>
-</header>
+<div class="dock" id="dock" data-open="false" data-logo="../assets/work/pill/logo-64.png" data-root="../">
+  <button class="dock-pill" id="dockBtn" type="button" aria-expanded="false" aria-controls="dockPanel" aria-label="Menu"><span class="dock-faces" id="dockFaces" aria-hidden="true"></span><span class="dock-dots" aria-hidden="true"><i></i><i></i><i></i></span></button>
+  <nav class="dock-panel" id="dockPanel" aria-label="Site">
+    <ul>
+        <li><a href="../"><span class="k">01</span><span>Home</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
+        <li><a href="#states"><span class="k">02</span><span>The pill</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
+        <li><a href="#modules"><span class="k">03</span><span>Modules</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
+        <li><a href="#input"><span class="k">04</span><span>Keys</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
+        <li><a href="#changelog"><span class="k">05</span><span>What's new</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
+        <li><a href="#spec"><span class="k">06</span><span>Spec</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
+        <li><a href="https://apps.microsoft.com/detail/9NPP7XF5Q45S" target="_blank" rel="noopener"><span class="k">07</span><span>Get it on Microsoft Store</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
+        <li><a href="https://vedrino.website/pill-land" target="_blank" rel="noopener"><span class="k">08</span><span>Pill Land on vedrino.website</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
+    </ul>
+    <p class="sep" aria-hidden="true"></p>
+    <button class="dock-hint" id="dockHint" type="button"><span>Quick launcher</span><span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>Space</kbd></span></button>
+  </nav>
+</div>
+<dialog class="launcher" id="launcher" aria-label="Quick launcher">
+  <form method="dialog" onsubmit="return false">
+    <div class="l-row"><svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="m12.5 12.5 4 4"/></svg><input id="launchInput" type="text" placeholder="Go to..." autocomplete="off" aria-label="Search this site"></div>
+    <div class="l-list" id="launchList"></div>
+    <div class="l-foot"><span><kbd>&uarr;</kbd><kbd>&darr;</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+  </form>
+</dialog>
 
 <main id="main">
-  <!-- HERO: the product is the hero -->
-  <section class="hero" id="top" aria-labelledby="h1">
+  <!-- HERO: the logo, lit, and the pill coming out of it -->
+  <section class="hero" id="top" aria-labelledby="h1" data-dock="logo|Pill Land|Version 3.0.3">
+    <a class="back" href="../"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg><span>Yadav Alok</span></a>
     <div class="grid hero-grid">
-      <div class="hero-copy">
+      <div class="hero-type">
         <p class="release reveal"><span class="live" aria-hidden="true"></span><span class="mono">v3.0.3</span><span>is live on the Microsoft Store</span></p>
-        <h1 id="h1" class="reveal" style="--i:1">The top of your screen, put&nbsp;to&nbsp;work.</h1>
-        <p class="lede reveal" style="--i:2">Pill Land is a Dynamic Island for Windows. Music, timers and what's next in your day sit in one black pill, right where you already look. Hover and it opens up.</p>
-        <div class="cta reveal" style="--i:3">
+        <h1 id="h1" class="mega"><span class="ln"><span>Pill</span></span><span class="ln"><span>Land<i class="end" aria-hidden="true"></i></span></span></h1>
+        <p class="tag reveal" style="--i:3">The top of your screen, put to work.</p>
+        <p class="lede reveal" style="--i:4">A Dynamic Island for Windows. Music, timers and what's next in your day sit in one black pill, right where you already look. Hover and it opens up.</p>
+        <div class="cta reveal" style="--i:5">
           <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9NPP7XF5Q45S" target="_blank" rel="noopener">Get it on Microsoft Store<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
           <a class="btn btn-line" href="#modules">See what's inside</a>
         </div>
-        <p class="hint reveal" style="--i:4"><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>Space</kbd><span>opens the quick launcher from anywhere</span></p>
       </div>
-      <figure class="hero-shot reveal" style="--i:2" id="heroShot">
-        <img src="../assets/work/pill/crop-island-1600.webp" srcset="../assets/work/pill/crop-island-900.webp 900w, ../assets/work/pill/crop-island-1600.webp 1600w" sizes="(min-width: 1100px) 62vw, 100vw" alt="Pill Land open on a Windows desktop: a slim notch with time and battery, a compact timer, and the full island with music, a timer and today's date" width="1600" height="648" fetchpriority="high" decoding="async">
+      <div class="lit" id="lit" aria-hidden="true">
+        <div class="lit-logo" id="litLogo">
+          <span class="dial"></span><span class="dial dial-b"></span>
+          <img class="lit-img" src="../assets/work/pill/logo-512.webp" srcset="../assets/work/pill/logo-512.webp 512w, ../assets/work/pill/logo-1024.png 1024w" sizes="(min-width: 1100px) 300px, 60vw" alt="" width="512" height="512" fetchpriority="high">
+          <div class="spill hpill" id="heroPill" data-state="0">
+            <div class="sface" data-face="0"><span class="art"></span><span class="st"><b>Midnight Drive</b><small>Lo-fi Beats</small></span><span class="eq"><i></i><i></i><i></i><i></i><i></i></span></div>
+            <div class="sface" data-face="1"><span class="ring"></span><span class="st"><b>Focus</b><small>Write the report</small></span><span class="mono num">24:59</span></div>
+            <div class="sface" data-face="2"><span class="cal mono">10</span><span class="st"><b>Team sync</b><small>in 10 min</small></span><span class="join">Join</span></div>
+            <div class="sface" data-face="3"><span class="bolt"><svg viewBox="0 0 16 16"><path d="M9 1 3 9h4l-1 6 6-8H8z"/></svg></span><span class="st"><b>Charging</b><small>Plugged in</small></span><span class="mono num">82%</span></div>
+          </div>
+        </div>
+        <p class="lit-note mono">Live. The pill at the top of this page is the same idea.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE ISLAND, OPEN: a real Store screenshot -->
+  <section class="deskband" id="desk" aria-label="Pill Land on a Windows desktop" data-dock="eq|Midnight Drive|Lo-fi Beats">
+    <div class="grid">
+      <figure class="hero-shot reveal" id="heroShot">
+        <img src="../assets/work/pill/crop-island-1600.webp" srcset="../assets/work/pill/crop-island-900.webp 900w, ../assets/work/pill/crop-island-1600.webp 1600w" sizes="(min-width: 1300px) 1240px, 92vw" alt="Pill Land open on a Windows desktop: a slim notch with time and battery, a compact timer, and the full island with music, a timer and today's date" width="1600" height="648" decoding="async">
         <figcaption><span class="mono">01</span> The island, open. Screenshot from the Store listing.</figcaption>
       </figure>
     </div>
-    <dl class="grid facts-row reveal" style="--i:5">
+    <dl class="grid facts-row reveal" style="--i:1">
       <div><dt>Runs on</dt><dd>Windows 10 and 11</dd></div>
       <div><dt>Price</dt><dd>Free during launch</dd></div>
       <div><dt>Account</dt><dd>None needed</dd></div>
@@ -72,12 +104,12 @@
   </section>
 
   <!-- STATES: a working component, not a mockup -->
-  <section class="states" id="states" aria-labelledby="states-h">
+  <section class="states" id="states" aria-labelledby="states-h" data-dock="cal|Team sync|in 10 min|Join|10">
     <div class="grid states-grid">
       <div class="states-copy">
         <p class="label reveal">States</p>
         <h2 id="states-h" class="h2 reveal">It changes with your day.</h2>
-        <p class="body reveal">The closed pill shows one thing at a time, the thing that matters now. Pick a state to see it.</p>
+        <p class="body reveal">The closed pill shows one thing at a time, the thing that matters now. Pick a state to see it, then look at the top of this page. That pill changes as you read.</p>
         <div class="tabs reveal" role="tablist" aria-label="Pill states" id="stateTabs">
           <button role="tab" aria-selected="true" aria-controls="stagePill" data-s="0" id="t0">Playing</button>
           <button role="tab" aria-selected="false" aria-controls="stagePill" data-s="1" id="t1" tabindex="-1">Focus</button>
@@ -105,7 +137,7 @@
   </section>
 
   <!-- MODULES: an index, not a card grid -->
-  <section class="modules" id="modules" aria-labelledby="mod-h">
+  <section class="modules" id="modules" aria-labelledby="mod-h" data-dock="ring|Focus|Write the report|24:59">
     <div class="grid mod-head">
       <p class="label reveal">Modules</p>
       <h2 id="mod-h" class="h2 reveal">Hover once. It's all there.</h2>
@@ -168,11 +200,13 @@
   </section>
 
   <!-- INPUT: how you drive it -->
-  <section class="input" id="input" aria-labelledby="in-h">
+  <section class="input" id="input" aria-labelledby="in-h" data-dock="logo|Quick launcher|Ctrl Alt Space">
     <div class="grid input-grid">
       <div>
         <p class="label reveal">Input</p>
         <h2 id="in-h" class="h2 reveal">Learn it in a minute.</h2>
+        <p class="body reveal">Try the launcher right here. Press the keys, or use the button.</p>
+        <button class="btn btn-line try-keys reveal" type="button" data-open-launcher style="--i:1"><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>Space</kbd></button>
       </div>
       <table class="keys reveal" style="--i:1">
         <caption class="sr">Ways to use Pill Land</caption>
@@ -188,8 +222,30 @@
     </div>
   </section>
 
+  <!-- CHANGELOG: release notes as a terminal -->
+  <section class="log" id="changelog" aria-labelledby="log-h" data-dock="bolt|What's new|Version 3.0.3|NEW">
+    <div class="grid log-grid">
+      <div class="log-copy">
+        <p class="label reveal">Changelog</p>
+        <h2 id="log-h" class="h2 reveal">What's new in 3.0.3.</h2>
+        <p class="body reveal">The release notes, as they shipped.</p>
+      </div>
+      <figure class="term reveal" style="--i:1" role="group" aria-label="Release notes for Pill Land 3.0.3">
+        <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span class="mono">pill-land changelog 3.0.3</span></div>
+        <ol class="term-body mono">
+          <li style="--n:0"><b class="plus">+</b><span>Theater Ambilight in real time. Zero lag, and no cost at all when you are not in Theater Mode.</span></li>
+          <li style="--n:1"><b class="plus">+</b><span>Full screen Picture in Picture keeps the whole frame, no cropping. F, F11 or a click. Scroll for volume and brightness, double click to seek.</span></li>
+          <li style="--n:2"><b class="plus">+</b><span>Bug reports from inside the app. Capture up to 3 screenshots or a 10 second clip, bundled with logs.</span></li>
+          <li style="--n:3"><b class="plus">+</b><span>Chrome keeps playing under Picture in Picture. Minimise and three finger swipe recover cleanly.</span></li>
+          <li style="--n:4"><b class="plus">+</b><span>10 live themes, synced lyrics, an 8 way resize and a notification strip that wraps the pill.</span></li>
+          <li style="--n:5" class="prompt" aria-hidden="true"><b>$</b><span class="caret"></span></li>
+        </ol>
+      </figure>
+    </div>
+  </section>
+
   <!-- SPEC -->
-  <section class="spec" id="spec" aria-labelledby="spec-h">
+  <section class="spec" id="spec" aria-labelledby="spec-h" data-dock="logo|Small, local, yours|No account, no ads">
     <div class="grid spec-grid">
       <div>
         <p class="label reveal">Spec</p>
@@ -209,7 +265,7 @@
   </section>
 
   <!-- CLOSE -->
-  <section class="close" aria-labelledby="close-h">
+  <section class="close" aria-labelledby="close-h" data-dock="logo|Pill Land|Free on the Store">
     <div class="grid close-grid">
       <h2 id="close-h" class="close-h reveal">Put it at the top of your screen.</h2>
       <div class="close-act reveal" style="--i:1">
@@ -226,6 +282,7 @@
     <a class="ul" href="#top">Back to top</a>
   </div>
 </footer>
-<script src="../assets/js/pill.js?v=1" defer></script>
+<script src="../assets/js/dock.js?v=1" defer></script>
+<script src="../assets/js/pill.js?v=2" defer></script>
 </body>
 </html>

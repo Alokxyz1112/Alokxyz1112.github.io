@@ -7,7 +7,7 @@
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
   // reveal
-  var rv = $$(".reveal");
+  var rv = $$(".reveal, .mega");
   if (reduce.matches || !("IntersectionObserver" in window)) rv.forEach(function (e) { e.classList.add("is-in"); });
   else {
     var io = new IntersectionObserver(function (es) {
@@ -16,20 +16,37 @@
     rv.forEach(function (e) { io.observe(e); });
   }
 
-  // bar
-  var bar = $("#bar"), tick = false;
-  function onScroll() { bar.classList.toggle("is-scrolled", scrollY > 8); tick = false; }
+  // scroll: the wide screenshot settles in as it rises (transform only)
+  var wide = $("#heroShot"), tick = false;
+  function onScroll() {
+    tick = false;
+    if (wide && !reduce.matches) {
+      var q = wide.getBoundingClientRect();
+      var t = Math.min(1, Math.max(0, (innerHeight - q.top) / (innerHeight * 0.85)));
+      wide.style.setProperty("--sc", (0.95 + 0.05 * t).toFixed(4));
+    }
+  }
   addEventListener("scroll", function () { if (!tick) { tick = true; requestAnimationFrame(onScroll); } }, { passive: true });
   onScroll();
 
-  // current section
-  if ("IntersectionObserver" in window) {
-    var links = $$('.bar nav a'), map = {};
-    links.forEach(function (a) { map[a.getAttribute("href").slice(1)] = a; });
-    var so = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { links.forEach(function (a) { a.classList.toggle("is-current", a === map[e.target.id]); }); } });
-    }, { rootMargin: "-45% 0px -50% 0px" });
-    Object.keys(map).forEach(function (id) { var s = document.getElementById(id); if (s) so.observe(s); });
+  // hero: the pill that comes out of the logo cycles through its states, and the logo tilts toward the pointer
+  var hp = $("#heroPill"), lit = $("#litLogo");
+  if (hp && !reduce.matches) {
+    var hs = 0, ht = null;
+    var hgo = function () { if (!ht) ht = setInterval(function () { hs = (hs + 1) % 4; hp.setAttribute("data-state", hs); }, 2600); };
+    setTimeout(hgo, 2400);
+    document.addEventListener("visibilitychange", function () { if (document.hidden) { clearInterval(ht); ht = null; } else hgo(); });
+  }
+  if (lit && fine.matches && !reduce.matches) {
+    var lraf = 0;
+    addEventListener("pointermove", function (e) {
+      if (lraf || scrollY > innerHeight) return;
+      lraf = requestAnimationFrame(function () {
+        lit.style.setProperty("--ry", ((e.clientX / innerWidth - 0.5) * 12).toFixed(2) + "deg");
+        lit.style.setProperty("--rx", ((0.5 - e.clientY / innerHeight) * 9).toFixed(2) + "deg");
+        lraf = 0;
+      });
+    }, { passive: true });
   }
 
   // states: tabs with arrow keys, auto-advance until the user takes over
@@ -66,19 +83,6 @@
     }, { threshold: 0.4 });
     vo.observe(pill);
     tabs.forEach(function (t) { t.addEventListener("click", function () { pill.dataset.touched = "1"; }); });
-  }
-
-  // hero shot: a very small parallax drift on pointer move (transform only)
-  var shot = $("#heroShot");
-  if (shot && fine.matches && !reduce.matches) {
-    var raf = 0;
-    addEventListener("pointermove", function (e) {
-      if (raf) return;
-      raf = requestAnimationFrame(function () {
-        var x = (e.clientX / innerWidth - 0.5) * -10, y = (e.clientY / innerHeight - 0.5) * -6;
-        shot.style.setProperty("--tx", x.toFixed(1) + "px"); shot.style.setProperty("--ty", y.toFixed(1) + "px"); raf = 0;
-      });
-    }, { passive: true });
   }
 
   // custom cursor ring over the stage

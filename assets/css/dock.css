@@ -1,0 +1,93 @@
+/* The dock: a live pill fixed to the top of every page. It changes with the section you are reading,
+   opens into the menu, and answers Ctrl+Alt+Space with a quick launcher.
+   Motion is transform and opacity only. */
+.dock{--dk-bg:#050505;--dk-line:#2c2c29;--dk-fg:#f5f5f3;--dk-fg2:#b6b4ae;--dk-fg3:#8f8d87;--dk-live:#ff9f45;
+  position:fixed;top:14px;left:50%;z-index:60;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 24px);color:var(--dk-fg);font-family:var(--f-sans)}
+.dock-pill{position:relative;display:flex;align-items:center;width:min(312px,calc(100vw - 24px));height:48px;padding:0 16px 0 8px;margin:0;border:1px solid var(--dk-line);border-radius:999px;
+  background:linear-gradient(#141413,#050505 70%);color:inherit;text-align:left;cursor:pointer;overflow:hidden;
+  box-shadow:0 0 0 1px rgba(0,0,0,.6),0 16px 34px -14px rgba(0,0,0,.6);transition:transform var(--d-m) var(--ease-snap)}
+.dock-pill:hover{transform:scale(1.025)}
+.dock-pill:active{transform:scale(.985);transition-duration:var(--d-xs)}
+.dock-pill:focus-visible{outline:2px solid var(--dk-live);outline-offset:3px}
+.dock-pill.bump{animation:dk-bump var(--d-m) var(--ease-snap)}
+@keyframes dk-bump{40%{transform:scale(1.045,.93)}}
+.dock-faces{position:relative;flex:1;min-width:0;height:100%}
+.dock-face{position:absolute;inset:0;display:flex;align-items:center;gap:10px;padding-right:6px}
+.dock-face.is-in{animation:dk-in var(--d-m) var(--ease-out) both}
+.dock-face.is-out{animation:dk-out var(--d-s) var(--ease-in-out) both}
+@keyframes dk-in{from{opacity:0;transform:translateY(12px) scale(.96)}}
+@keyframes dk-out{to{opacity:0;transform:translateY(-12px) scale(.96)}}
+.d-t{display:grid;line-height:1.15;flex:1;min-width:0}
+.d-t b{font-size:13.5px;font-weight:600;letter-spacing:-.005em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.d-t small{font-size:11.5px;color:var(--dk-fg3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.d-t em{font-style:italic}
+.d-logo{width:32px;height:32px;flex:none;filter:drop-shadow(0 3px 6px rgba(0,0,0,.6))}
+.d-art{width:32px;height:32px;border-radius:50%;flex:none;background:radial-gradient(circle at 35% 30%,#f2d7b5,#b9774a 45%,#3b2618 80%)}
+.d-eq{display:flex;gap:2.5px;align-items:center;height:18px}
+.d-eq i{width:3px;height:18px;border-radius:2px;background:var(--dk-live);animation:dk-eq 1s var(--ease-in-out) infinite alternate}
+.d-eq i:nth-child(2){animation-delay:-.4s}.d-eq i:nth-child(3){animation-delay:-.7s}.d-eq i:nth-child(4){animation-delay:-.2s}
+@keyframes dk-eq{from{transform:scaleY(.22)}to{transform:scaleY(1)}}
+.d-ring{width:32px;height:32px;border-radius:50%;flex:none;background:conic-gradient(var(--dk-live) 0 300deg,#2c2c29 0);-webkit-mask:radial-gradient(circle,transparent 11px,#000 12px);mask:radial-gradient(circle,transparent 11px,#000 12px)}
+.d-cal{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;flex:none;background:#1b1b19;font:500 12px var(--f-mono)}
+.d-bolt{width:32px;height:32px;display:grid;place-items:center;flex:none}
+.d-bolt svg{width:16px;height:16px;fill:var(--dk-live)}
+.d-mono{font:500 13px var(--f-mono);font-variant-numeric:tabular-nums;color:var(--dk-fg)}
+.d-join{font-size:12px;font-weight:600;background:var(--dk-fg);color:#050505;padding:5px 11px;border-radius:999px}
+.d-tag{font:500 11px var(--f-mono);color:var(--dk-live);border:1px solid #3a3936;padding:3px 9px;border-radius:999px;flex:none}
+.d-dot{width:7px;height:7px;border-radius:50%;background:var(--dk-live);flex:none;animation:dk-live 2.4s var(--ease-out) infinite}
+@keyframes dk-live{0%{box-shadow:0 0 0 0 rgba(255,159,69,.5)}70%,100%{box-shadow:0 0 0 7px rgba(255,159,69,0)}}
+.dock-dots{display:flex;gap:3px;margin-left:10px;flex:none;opacity:.55;transition:opacity var(--d-s) var(--ease-out)}
+.dock-dots i{width:3px;height:3px;border-radius:50%;background:var(--dk-fg)}
+.dock-pill:hover .dock-dots,.dock[data-open="true"] .dock-dots{opacity:1}
+
+/* the panel drops out of the pill */
+.dock-panel{position:absolute;top:56px;left:50%;width:min(372px,calc(100vw - 24px));padding:8px;border:1px solid var(--dk-line);border-radius:26px;background:#0a0a09;
+  box-shadow:0 30px 60px -24px rgba(0,0,0,.7);transform:translateX(-50%) scale(.9,.82) translateY(-10px);transform-origin:50% 0;opacity:0;visibility:hidden;
+  transition:transform var(--d-m) var(--ease-out),opacity var(--d-s) var(--ease-out),visibility 0s linear var(--d-m)}
+.dock[data-open="true"] .dock-panel{transform:translateX(-50%);opacity:1;visibility:visible;transition-delay:0s}
+.dock-panel ul{display:grid;gap:1px}
+.dock-panel li{transform:translateY(-6px);opacity:0;transition:transform var(--d-m) var(--ease-out),opacity var(--d-m) var(--ease-out);transition-delay:0s}
+.dock[data-open="true"] .dock-panel li{transform:none;opacity:1;transition-delay:calc(60ms + var(--k,0) * 28ms)}
+.dock-panel a,.dock-hint{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;align-items:center;gap:6px;width:100%;padding:11px 14px;border:0;border-radius:18px;background:transparent;color:var(--dk-fg);font:500 15px var(--f-sans);text-decoration:none;text-align:left;cursor:pointer;transition:background-color var(--d-s) var(--ease-out)}
+.dock-panel a:hover,.dock-panel a:focus-visible,.dock-hint:hover{background:#171715}
+.dock-panel a:focus-visible,.dock-hint:focus-visible{outline:2px solid var(--dk-live);outline-offset:-2px}
+.dock-panel .k{font:400 12px var(--f-mono);color:var(--dk-fg3)}
+.dock-panel .go{width:14px;height:14px;fill:none;stroke:var(--dk-fg3);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform var(--d-m) var(--ease-out),stroke var(--d-s) var(--ease-out)}
+.dock-panel a:hover .go{transform:translateX(3px);stroke:var(--dk-live)}
+.dock-panel em{font-style:italic}
+.dock-panel .sep{height:1px;margin:6px 14px;background:var(--dk-line)}
+.dock-hint{grid-template-columns:minmax(0,1fr) auto;font-size:13px;color:var(--dk-fg2)}
+.dock-hint span:last-child{display:flex;gap:4px}
+.dock kbd,.launcher kbd{display:inline-grid;place-items:center;min-width:24px;height:22px;padding:0 6px;border-radius:5px;border:1px solid #2c2c29;border-bottom-width:2px;background:#0e0e0d;font:400 11px var(--f-mono);color:var(--dk-fg,#f5f5f3)}
+
+/* without script the pill is not needed: a plain bar of links stays */
+html:not(.js) .dock{position:absolute}
+html:not(.js) .dock-pill{display:none}
+html:not(.js) .dock-panel{position:static;opacity:1;visibility:visible;transform:none;width:auto;display:flex;flex-wrap:wrap}
+html:not(.js) .dock-panel ul{display:flex;flex-wrap:wrap}
+html:not(.js) .dock-panel li{opacity:1;transform:none}
+html:not(.js) .dock-panel a{grid-template-columns:auto;padding:8px 12px}
+html:not(.js) .dock-panel .k,html:not(.js) .dock-panel .go,html:not(.js) .dock-hint,html:not(.js) .dock-panel .sep{display:none}
+
+/* the launcher: Ctrl+Alt+Space */
+.launcher{width:min(560px,calc(100vw - 24px));margin:14vh auto auto;padding:0;border:1px solid #2c2c29;border-radius:24px;background:#0a0a09;color:#f5f5f3;font-family:var(--f-sans);box-shadow:0 40px 80px -30px #000;overflow:hidden}
+.launcher::backdrop{background:rgba(5,5,5,.6)}
+.launcher[open]{animation:dk-pop var(--d-m) var(--ease-snap)}
+@keyframes dk-pop{from{opacity:0;transform:translateY(-14px) scale(.96)}}
+.launcher form{margin:0}
+.l-row{display:flex;align-items:center;gap:12px;padding:6px 20px;border-bottom:1px solid #2c2c29}
+.l-row svg{width:18px;height:18px;fill:none;stroke:#8f8d87;stroke-width:1.6;stroke-linecap:round;flex:none}
+.l-row input{flex:1;min-width:0;height:54px;border:0;background:transparent;font:400 17px var(--f-sans);color:#f5f5f3;outline:none}
+.l-row input::placeholder{color:#8f8d87}
+.l-list{max-height:min(46vh,360px);overflow:auto;padding:8px;display:grid;gap:1px}
+.l-list a{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:6px;align-items:center;padding:11px 14px;border-radius:16px;color:#f5f5f3;text-decoration:none;font-size:15px;font-weight:500}
+.l-list a.is-sel,.l-list a:hover{background:#171715}
+.l-list a:focus-visible{outline:2px solid #ff9f45;outline-offset:-2px}
+.l-list .k{font:400 12px var(--f-mono);color:#8f8d87}
+.l-list .go{width:14px;height:14px;fill:none;stroke:#8f8d87;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.l-list em{font-style:italic}
+.l-foot{display:flex;gap:16px;align-items:center;padding:10px 20px;border-top:1px solid #2c2c29;font-size:12px;color:#8f8d87}
+.l-foot span{display:inline-flex;gap:6px;align-items:center}
+.l-empty{padding:18px 14px;color:#8f8d87;font-size:15px}
+
+@media (prefers-reduced-motion:reduce){.d-eq i{animation:none;transform:scaleY(.6)}.d-dot{animation:none}.dock-pill:hover{transform:none}.dock-panel li{transform:none;opacity:1}}
