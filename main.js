@@ -34,7 +34,7 @@
     var c=el('article','proj glass reveal'+(p.featured?' featured':''));
     if(p.featured) c.appendChild(el('div','label','Featured'));
     if(p.icon){var ic=new Image();ic.src=p.icon;ic.alt=p.name+' logo';ic.width=56;ic.height=56;ic.loading='lazy';ic.className='picon';c.appendChild(ic);}
-    c.appendChild(el('h3',null,p.name)); c.appendChild(el('p',null,p.text));
+    c.appendChild(el('h3',null,p.name)); var pp=el('p',null,p.html?'':p.text); if(p.html) pp.innerHTML=p.text; c.appendChild(pp);
     var t=el('div','tags'); (p.tags||[]).forEach(function(x){t.appendChild(el('span',null,x))}); c.appendChild(t);
     var l=el('div','links');
     if(p.link){var a=el('a','btn magnetic','View on GitHub');a.href=p.link;a.target='_blank';a.rel='noopener';l.appendChild(a);}
