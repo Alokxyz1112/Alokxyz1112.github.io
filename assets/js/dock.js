@@ -117,3 +117,33 @@
     dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
   } else { var h = $("#dockHint"); if (h) h.parentNode.removeChild(h); }
 })();
+
+/* Segmented switchers: a tablist with data-switch="stackId" shows one child of the stack at a time.
+   Arrow keys move, Home and End jump. Optional data-cap names a caption fed from the stack's data-caps. */
+(function () {
+  "use strict";
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  $$("[data-switch]").forEach(function (list) {
+    var stack = document.getElementById(list.getAttribute("data-switch"));
+    if (!stack) return;
+    var tabs = $$("[role=tab]", list), panes = Array.prototype.slice.call(stack.children);
+    var cap = list.getAttribute("data-cap") ? document.getElementById(list.getAttribute("data-cap")) : null;
+    var caps = (stack.getAttribute("data-caps") || "").split("|");
+    function show(n, focus) {
+      tabs.forEach(function (t, i) { var on = i === n; t.setAttribute("aria-selected", on ? "true" : "false"); t.tabIndex = on ? 0 : -1; if (on && focus) t.focus(); });
+      panes.forEach(function (p, i) { p.classList.toggle("is-on", i === n); });
+      if (cap && caps[n]) cap.textContent = caps[n];
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { show(i); });
+      t.addEventListener("keydown", function (e) {
+        var k = e.key, n = null;
+        if (k === "ArrowRight") n = (i + 1) % tabs.length;
+        if (k === "ArrowLeft") n = (i + tabs.length - 1) % tabs.length;
+        if (k === "Home") n = 0;
+        if (k === "End") n = tabs.length - 1;
+        if (n !== null) { e.preventDefault(); show(n, true); }
+      });
+    });
+  });
+})();

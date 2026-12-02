@@ -1,0 +1,80 @@
+/* Honey: the Pill Land 3.0.3 amber theme, applied to the whole site.
+   Warm black-brown backdrop, one amber, island containers with fine amber hairlines
+   and the faint hex texture the app draws inside its island. Loaded last on every page. */
+:root:root{
+  --hx-bg:#0b0805; --hx-bg-2:#110c07; --hx-bg-3:#18110a; --hx-bg-4:#21170d;
+  --hx-fg:#f6ecdd; --hx-fg-2:#cdbda6; --hx-fg-3:#9d8c75;
+  --hx-amber:#ff9f45; --hx-amber-2:#ffb86e; --hx-amber-deep:#c96f1e;
+  --hx-line:rgba(255,159,69,.16); --hx-line-2:rgba(255,159,69,.32); --hx-line-3:rgba(255,159,69,.6);
+  --hx-hex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24.25' height='42' viewBox='0 0 24.25 42'%3E%3Cpath d='M12.12 0L24.25 7V21L12.12 28L0 21V7ZM12.12 28V42' fill='none' stroke='%23ff9f45' stroke-opacity='.075' stroke-width='1'/%3E%3C/svg%3E");
+  --hx-island:linear-gradient(180deg,rgba(46,31,16,.72),rgba(17,11,6,.9));
+
+  /* home and CV tokens, remapped */
+  --paper:var(--hx-bg); --paper-2:var(--hx-bg-2); --paper-3:var(--hx-bg-4);
+  --ink:var(--hx-fg); --ink-2:var(--hx-fg-2); --ink-3:var(--hx-fg-3);
+  --rule:var(--hx-line); --rule-2:var(--hx-line-2);
+  --amber:var(--hx-amber); --amber-ink:var(--hx-amber-2); --amber-soft:rgba(255,159,69,.12);
+  --night:#070503; --night-2:var(--hx-bg-2); --night-3:var(--hx-bg-3);
+  --night-ink:var(--hx-fg); --night-ink-2:var(--hx-fg-2); --night-ink-3:var(--hx-fg-3);
+  --night-rule:var(--hx-line); --night-rule-2:var(--hx-line-2);
+  /* Pill Land page tokens, remapped */
+  --bg:var(--hx-bg); --bg-2:var(--hx-bg-2); --bg-3:var(--hx-bg-3);
+  --fg:var(--hx-fg); --fg-2:var(--hx-fg-2); --fg-3:var(--hx-fg-3);
+  --hair:var(--hx-line); --hair-2:var(--hx-line-2);
+  --live:var(--hx-amber); --live-soft:rgba(255,159,69,.14);
+}
+html{background:var(--hx-bg);color-scheme:dark}
+body{background:transparent!important;color:var(--hx-fg)!important;position:relative}
+/* the wallpaper: warm black, an amber glow low on the left, like the app's desktop */
+body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background:radial-gradient(120% 80% at 0% 100%,rgba(255,140,40,.2),rgba(255,140,40,.05) 40%,transparent 62%),
+             radial-gradient(70% 50% at 100% 0%,rgba(255,159,69,.06),transparent 60%),var(--hx-bg)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--hx-hex);opacity:.55;
+  -webkit-mask:radial-gradient(90% 70% at 0% 100%,#000,transparent 70%);mask:radial-gradient(90% 70% at 0% 100%,#000,transparent 70%)}
+::selection{background:var(--hx-amber);color:#1a0f05}
+:focus-visible{outline-color:var(--hx-amber)!important}
+
+/* the island: one container used everywhere */
+.isle{position:relative;border-radius:30px;border:1px solid var(--hx-line-2);background:var(--hx-hex),var(--hx-island);
+  box-shadow:inset 0 1px 0 rgba(255,214,170,.06),0 0 0 1px rgba(0,0,0,.6),0 40px 90px -46px rgba(255,140,40,.35)}
+.isle-pad{padding:clamp(18px,2.6vw,32px)}
+.shot-frame{border-radius:18px;overflow:hidden;border:1px solid var(--hx-line);background:#000}
+.shot-frame img{width:100%}
+
+/* buttons in Honey: amber is the one filled colour */
+.btn-solid,.btn-primary,.btn-light{background:var(--hx-amber)!important;color:#1a0f05!important;border-color:transparent!important}
+.btn-solid:hover,.btn-primary:hover,.btn-light:hover{background:var(--hx-amber-2)!important}
+.btn-ghost,.btn-line,.btn-night{border-color:var(--hx-line-2)!important;color:var(--hx-fg)!important;background:rgba(255,159,69,.03)}
+.btn-ghost:hover,.btn-line:hover,.btn-night:hover{border-color:var(--hx-line-3)!important}
+.btn{border-radius:999px}
+kbd{border-color:var(--hx-line-2)!important;background:var(--hx-bg-3)!important;color:var(--hx-fg)!important}
+
+/* chips, like the app's small amber-edged tags */
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;border:1px solid var(--hx-line-2);font:500 12px var(--f-mono);color:var(--hx-amber-2);background:rgba(255,159,69,.05)}
+.chip.on{background:var(--hx-amber);color:#1a0f05;border-color:transparent}
+
+/* segmented control, the app's Today / Next / Habits pattern */
+.seg-h{display:flex;flex-wrap:wrap;gap:6px;padding:0;border:0;background:none;max-width:100%}
+.seg-h button{flex:none;white-space:nowrap;border:1px solid var(--hx-line-2);background:rgba(0,0,0,.35);color:var(--hx-fg-2);padding:8px 15px;border-radius:999px;font:500 14px var(--f-sans);cursor:pointer;transition:background-color var(--d-s) var(--ease-out),color var(--d-s) var(--ease-out),border-color var(--d-s) var(--ease-out)}
+.seg-h button:hover{color:var(--hx-fg);border-color:var(--hx-line-3)}
+.seg-h button[aria-selected="true"]{background:var(--hx-amber);border-color:var(--hx-amber);color:#1a0f05}
+.seg-h button:focus-visible{outline:2px solid var(--hx-amber-2);outline-offset:2px}
+
+/* stacked shots that a seg control switches; without JS they simply list */
+.stack{display:grid}
+html.js .stack > *{grid-area:1/1;opacity:0;transform:translate3d(0,10px,0) scale(.985);transition:opacity var(--d-m) var(--ease-out),transform var(--d-m) var(--ease-out);pointer-events:none}
+html.js .stack > .is-on{opacity:1;transform:none;pointer-events:auto}
+html:not(.js) .stack{gap:16px}
+html:not(.js) .seg-h,html:not(.js) [data-cap]{display:none}
+
+/* dock in Honey */
+.dock{--dk-bg:#0d0905;--dk-line:rgba(255,159,69,.34);--dk-fg:#f6ecdd;--dk-fg2:#cdbda6;--dk-fg3:#9d8c75}
+.dock-pill{background:linear-gradient(#1d140b,#0a0704 70%)!important;box-shadow:0 0 0 1px rgba(0,0,0,.7),0 16px 34px -14px rgba(0,0,0,.8),0 0 30px -12px rgba(255,140,40,.35)!important}
+.dock-panel,.launcher{background:var(--hx-hex),linear-gradient(180deg,#1a1209,#0b0805)!important;border-color:var(--dk-line,rgba(255,159,69,.34))!important}
+.launcher{border-color:rgba(255,159,69,.34)!important}
+.dock-panel a:hover,.dock-panel a:focus-visible,.dock-hint:hover,.l-list a.is-sel,.l-list a:hover{background:rgba(255,159,69,.1)!important}
+.d-cal{background:#2a1d10!important}
+.l-row,.l-foot{border-color:rgba(255,159,69,.2)!important}
+
+@media (prefers-reduced-motion:reduce){html.js .stack > *{transform:none}}
+@media print{body::before,body::after{display:none}}

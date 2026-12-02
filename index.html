@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Yadav Alok. Building what I wish existed.</title>
 <meta name="description" content="I'm Alok. I design, build and ship my own apps. Hobee for Android, Pill Land for Windows, and Vedrino, now in testing.">
-<meta name="theme-color" content="#f5f3ee">
-<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#0b0805">
+<meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://alokxyz1112.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Yadav Alok">
@@ -23,7 +23,8 @@
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/base.css?v=3">
 <link rel="stylesheet" href="assets/css/dock.css?v=1">
-<link rel="stylesheet" href="assets/css/site.css?v=3">
+<link rel="stylesheet" href="assets/css/site.css?v=4">
+<link rel="stylesheet" href="assets/css/honey.css?v=2">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -33,7 +34,7 @@
   <button class="dock-pill" id="dockBtn" type="button" aria-expanded="false" aria-controls="dockPanel" aria-label="Menu"><span class="dock-faces" id="dockFaces" aria-hidden="true"></span><span class="dock-dots" aria-hidden="true"><i></i><i></i><i></i></span></button>
   <nav class="dock-panel" id="dockPanel" aria-label="Site">
     <ul>
-        <li><a href="#journey"><span class="k">01</span><span>Journey</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
+        <li><a href="#journey"><span class="k">01</span><span>The apps</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
         <li><a href="pill-land/"><span class="k">02</span><span>Pill Land</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
         <li><a href="#compare"><span class="k">03</span><span>Compare</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
         <li><a href="#vedrino"><span class="k">04</span><span><em>Vedrino</em></span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
@@ -61,14 +62,13 @@
       <p class="hello reveal"><img src="assets/work/alok-320.webp" alt="" width="40" height="40">Hi, I'm Alok.</p>
       <h1 class="mega" id="mega"><span class="ln"><span>Building</span></span><span class="ln"><span>what I <em>wish</em></span></span><span class="ln"><span>existed.</span></span></h1>
       <div class="hero-low">
-        <p class="lede reveal" style="--i:3">I design, code and ship my own apps, solo. Two are out in the world. The third is in testing.</p>
+        <p class="lede reveal" style="--i:3">I design, code and ship my own apps, solo. Pill Land and Hobee are out in the world. <em class="v">Vedrino</em> is in testing.</p>
         <nav class="tray reveal" style="--i:4" aria-label="The three apps">
-          <a href="#first-app"><img src="assets/hobee-logo.webp?v=1" alt="" width="64" height="64"><span class="t-n"><span data-first-app>Hobee</span></span><span class="t-s">Shipped</span></a>
-          <a href="#pill-land"><img src="assets/work/pill/logo-192.webp" alt="" width="64" height="64"><span class="t-n">Pill Land</span><span class="t-s">Shipped</span></a>
+          <a href="#pill-land"><img src="assets/work/pill/amber/logo-192.png" alt="" width="64" height="64"><span class="t-n">Pill Land</span><span class="t-s">Windows</span></a>
+          <a href="#first-app"><img src="assets/hobee-logo.webp?v=1" alt="" width="64" height="64"><span class="t-n"><span data-first-app>Hobee</span></span><span class="t-s">Android</span></a>
           <a href="#vedrino"><img src="assets/work/vedrino/icon-160.webp" alt="" width="64" height="64"><span class="t-n"><em class="v">Vedrino</em></span><span class="t-s">In testing</span></a>
         </nav>
       </div>
-      <p class="scroll-cue reveal" style="--i:5" aria-hidden="true"><span></span>Scroll. The pill up top follows along.</p>
     </div>
   </section>
 
@@ -81,11 +81,50 @@
       <ol class="line" id="line">
         <li class="line-fill" aria-hidden="true"></li>
 
-        <!-- 01 -->
-        <li class="st" id="first-app" data-dock="icon|Hobee|01 / Android|Shipped|assets/hobee-logo.webp">
+        <!-- 01 PILL LAND -->
+        <li class="st st-pl" id="pill-land" data-dock="icon|Pill Land|01 / Windows|Live|assets/work/pill/amber/logo-64.png">
+          <div class="rail"><span class="node"><img src="assets/work/pill/amber/logo-256.webp" srcset="assets/work/pill/amber/logo-256.webp 256w, assets/work/pill/amber/logo-512.webp 512w" sizes="72px" alt="" width="72" height="72"></span></div>
+          <div class="st-body">
+            <p class="st-meta reveal">01 <span>The flagship. Shipped, on Windows.</span></p>
+            <div class="pl-panel isle">
+              <div class="pl-top">
+                <h3 class="pl-name reveal">Pill Land</h3>
+                <div class="pl-side reveal" style="--i:1">
+                  <p class="pl-line">A Dynamic Island for Windows.</p>
+                  <p class="pl-sub">A live pill at the top of your screen. Hover, and it opens into everything you need.</p>
+                  <div class="actions">
+                    <a class="btn btn-light" href="https://apps.microsoft.com/detail/9NPP7XF5Q45S" target="_blank" rel="noopener">Get it free on Microsoft Store <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
+                    <a class="btn btn-night" href="pill-land/">The full Pill Land page</a>
+                  </div>
+                </div>
+              </div>
+              <div class="pl-tabs reveal">
+                <div class="seg-h" role="tablist" aria-label="Pill Land island tabs" data-switch="plStack" data-cap="plCap">
+                  <button role="tab" aria-selected="true" aria-controls="plStack">Home</button>
+                  <button role="tab" aria-selected="false" aria-controls="plStack" tabindex="-1">Planner</button>
+                  <button role="tab" aria-selected="false" aria-controls="plStack" tabindex="-1">Focus Shield</button>
+                  <button role="tab" aria-selected="false" aria-controls="plStack" tabindex="-1">Capture</button>
+                  <button role="tab" aria-selected="false" aria-controls="plStack" tabindex="-1">Focus</button>
+                </div>
+                <p class="pl-tabcap mono" id="plCap" aria-live="polite">Music, a timer, the date and live weather.</p>
+              </div>
+              <div class="stack pl-stack" id="plStack" data-caps="Music, a timer, the date and live weather.|Add a task in plain words. Today, next and habits.|Block apps and sites while you work.|Screenshot, snip, record, camera, PDF and phone share.|The countdown, right in the island.">
+                <figure class="shot-frame is-on"><img src="assets/work/pill/v4/island-home-1327.webp" srcset="assets/work/pill/v4/island-home-900.webp 900w, assets/work/pill/v4/island-home-1327.webp 1327w" sizes="(min-width: 1300px) 1000px, 88vw" alt="Pill Land island, Home tab: music controls, a timer, and a date card showing 19 degrees and cloudy" width="1327" height="495" decoding="async"></figure>
+                <figure class="shot-frame"><img src="assets/work/pill/v4/island-planner-1327.webp" srcset="assets/work/pill/v4/island-planner-900.webp 900w, assets/work/pill/v4/island-planner-1327.webp 1327w" sizes="(min-width: 1300px) 1000px, 88vw" alt="Pill Land island, Planner tab with a task box and Today, Next and Habits" width="1327" height="495" loading="lazy" decoding="async"></figure>
+                <figure class="shot-frame"><img src="assets/work/pill/v4/island-shield-1327.webp" srcset="assets/work/pill/v4/island-shield-900.webp 900w, assets/work/pill/v4/island-shield-1327.webp 1327w" sizes="(min-width: 1300px) 1000px, 88vw" alt="Pill Land island, Focus Shield tab listing blocked apps and websites" width="1327" height="495" loading="lazy" decoding="async"></figure>
+                <figure class="shot-frame"><img src="assets/work/pill/v4/island-capture-1327.webp" srcset="assets/work/pill/v4/island-capture-900.webp 900w, assets/work/pill/v4/island-capture-1327.webp 1327w" sizes="(min-width: 1300px) 1000px, 88vw" alt="Pill Land island, Capture tab: screenshot, snip, record, camera, microphone, PDF and quick share" width="1327" height="495" loading="lazy" decoding="async"></figure>
+                <figure class="shot-frame"><img src="assets/work/pill/v4/island-focus-1327.webp" srcset="assets/work/pill/v4/island-focus-900.webp 900w, assets/work/pill/v4/island-focus-1327.webp 1327w" sizes="(min-width: 1300px) 1000px, 88vw" alt="Pill Land island with a running focus ring at 24:58" width="1327" height="495" loading="lazy" decoding="async"></figure>
+              </div>
+              <p class="pl-meta reveal">Windows 10 and 11. Free during launch. No account, no ads, no tracking. Version 3.0.3. Real screenshots in the Honey theme.</p>
+            </div>
+          </div>
+        </li>
+
+        <!-- 02 HOBEE -->
+        <li class="st" id="first-app" data-dock="icon|Hobee|02 / Android|Shipped|assets/hobee-logo.webp">
           <div class="rail"><span class="node"><img src="assets/hobee-logo.webp?v=1" alt="" width="72" height="72" loading="lazy"></span></div>
           <div class="st-body">
-            <p class="st-meta reveal">01 <span>Where it started. Shipped, on Android.</span></p>
+            <p class="st-meta reveal">02 <span>Where it started. Shipped, on Android.</span></p>
             <div class="st-grid">
               <div class="st-copy">
                 <h3 class="st-name reveal"><span data-first-app>Hobee</span></h3>
@@ -110,41 +149,33 @@
           </div>
         </li>
 
-        <!-- 02 -->
-        <li class="st st-pl" id="pill-land" data-dock="icon|Pill Land|02 / Windows|Live|assets/work/pill/logo-64.png">
-          <div class="rail"><span class="node"><img src="assets/work/pill/logo-256.webp" srcset="assets/work/pill/logo-256.webp 256w, assets/work/pill/logo-512.png 512w" sizes="72px" alt="" width="72" height="72" loading="lazy"></span></div>
-          <div class="st-body">
-            <p class="st-meta reveal">02 <span>The flagship. Shipped, on Windows.</span></p>
-            <div class="pl-panel">
-              <div class="pl-top">
-                <h3 class="pl-name reveal">Pill Land</h3>
-                <div class="pl-side reveal" style="--i:1">
-                  <p class="pl-line">A Dynamic Island for Windows.</p>
-                  <p class="pl-sub">A live pill at the top of your screen. Hover, and it opens into everything you need.</p>
-                  <div class="actions">
-                    <a class="btn btn-light" href="https://apps.microsoft.com/detail/9NPP7XF5Q45S" target="_blank" rel="noopener">Get it free on Microsoft Store <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
-                    <a class="btn btn-night" href="pill-land/">The full Pill Land page</a>
-                  </div>
-                </div>
-              </div>
-              <figure class="pl-shot" id="plShot">
-                <img src="assets/work/pill/crop-island-1600.webp" srcset="assets/work/pill/crop-island-900.webp 900w, assets/work/pill/crop-island-1600.webp 1600w" sizes="(min-width: 1300px) 1000px, 92vw" alt="Pill Land open at the top of a Windows desktop, showing music, a focus timer and today's date" width="1600" height="648" loading="lazy" decoding="async">
-              </figure>
-              <p class="pl-meta reveal">Windows 10 and 11. Free during launch. No account, no ads, no tracking. Version 3.0.3.</p>
-            </div>
-          </div>
-        </li>
 
-        <!-- 03 -->
+        <!-- 03 VEDRINO -->
         <li class="st" id="vedrino" data-dock="icon|*Vedrino*|03 / Android|Testing|assets/work/vedrino/icon-160.webp">
           <div class="rail"><span class="node"><img src="assets/work/vedrino/icon-160.webp" alt="" width="72" height="72" loading="lazy"></span></div>
           <div class="st-body">
             <p class="st-meta reveal">03 <span>What's next. In testing, on Android.</span></p>
             <div class="st-grid st-grid-rev">
-              <div class="ved-phones reveal" style="--i:1">
-                <figure class="phone v1"><img src="assets/work/vedrino/home-540.webp" alt="Vedrino home screen with a focus orb and a start focus button" width="540" height="1202" loading="lazy" decoding="async"></figure>
-                <figure class="phone v2"><img src="assets/work/vedrino/study-540.webp" alt="Vedrino study timer running at 55 minutes" width="540" height="1202" loading="lazy" decoding="async"></figure>
-                <figure class="phone v3"><img src="assets/work/vedrino/plan-540.webp" alt="Vedrino plan screen with a week strip and a timeline" width="540" height="1202" loading="lazy" decoding="async"></figure>
+              <div class="ved-ui reveal" style="--i:1">
+                <div class="ved-phones">
+                  <figure class="phone v1"><img src="assets/work/vedrino/study-540.webp" alt="Vedrino study timer running at 55 minutes" width="540" height="1202" loading="lazy" decoding="async"></figure>
+                  <figure class="phone v2"><div class="stack" id="vedStack">
+                    <img class="is-on" src="assets/work/vedrino/honey-540.webp" alt="Vedrino home screen in the Honey theme, with the focus orb and Start focus" width="540" height="1202" loading="lazy" decoding="async">
+                    <img src="assets/work/vedrino/aurora-540.webp" alt="Vedrino home screen in the Aurora theme" width="540" height="1202" loading="lazy" decoding="async">
+                    <img src="assets/work/vedrino/lagoon-540.webp" alt="Vedrino home screen in the Lagoon theme" width="540" height="1202" loading="lazy" decoding="async">
+                    <img src="assets/work/vedrino/ink-540.webp" alt="Vedrino home screen in the Ink theme" width="540" height="1202" loading="lazy" decoding="async">
+                    <img src="assets/work/vedrino/cassis-540.webp" alt="Vedrino home screen in the Cassis theme" width="540" height="1202" loading="lazy" decoding="async">
+                  </div></figure>
+                  <figure class="phone v3"><img src="assets/work/vedrino/block-540.webp" alt="Vedrino Block screen: strict mode and limits for Shorts and Reels" width="540" height="1202" loading="lazy" decoding="async"></figure>
+                </div>
+                <div class="seg-h ved-seg" role="tablist" aria-label="Vedrino themes" data-switch="vedStack">
+                  <button role="tab" aria-selected="true" aria-controls="vedStack">Honey</button>
+                  <button role="tab" aria-selected="false" aria-controls="vedStack" tabindex="-1">Aurora</button>
+                  <button role="tab" aria-selected="false" aria-controls="vedStack" tabindex="-1">Lagoon</button>
+                  <button role="tab" aria-selected="false" aria-controls="vedStack" tabindex="-1">Ink</button>
+                  <button role="tab" aria-selected="false" aria-controls="vedStack" tabindex="-1">Cassis</button>
+                </div>
+                <p class="ved-cap mono">Real screens from the <em class="v">Vedrino</em> Android app.</p>
               </div>
               <div class="st-copy">
                 <h3 class="st-name ved-name reveal"><em class="v">Vedrino</em></h3>
@@ -333,7 +364,7 @@
   </div>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="assets/js/dock.js?v=1" defer></script>
-<script src="assets/js/site.js?v=2" defer></script>
+<script src="assets/js/dock.js?v=2" defer></script>
+<script src="assets/js/site.js?v=3" defer></script>
 </body>
 </html>

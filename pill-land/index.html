@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pill Land. A Dynamic Island for Windows 10 and 11.</title>
 <meta name="description" content="Pill Land puts a live pill at the top of your Windows screen: music, focus timers, your next meeting and battery. Hover and it opens into controls, a planner and tools. Free during launch on the Microsoft Store.">
-<meta name="theme-color" content="#050505">
+<meta name="theme-color" content="#0b0805">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://alokxyz1112.github.io/pill-land/">
 <meta property="og:type" content="website">
@@ -15,22 +15,23 @@
 <meta property="og:image" content="https://alokxyz1112.github.io/assets/og-pill-land.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../assets/work/pill/logo-32.png?v=1" sizes="32x32" type="image/png">
-<link rel="icon" href="../assets/work/pill/logo-48.png?v=1" sizes="48x48" type="image/png">
-<link rel="icon" href="../assets/work/pill/logo-192.png?v=1" sizes="192x192" type="image/png">
-<link rel="apple-touch-icon" href="../assets/work/pill/logo-180.png?v=1">
+<link rel="icon" href="../assets/work/pill/amber/logo-32.png?v=1" sizes="32x32" type="image/png">
+<link rel="icon" href="../assets/work/pill/amber/logo-48.png?v=1" sizes="48x48" type="image/png">
+<link rel="icon" href="../assets/work/pill/amber/logo-192.png?v=1" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="../assets/work/pill/amber/logo-180.png?v=1">
 <link rel="manifest" href="site.webmanifest?v=1">
 <link rel="preload" href="../assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/base.css?v=3">
 <link rel="stylesheet" href="../assets/css/dock.css?v=1">
-<link rel="stylesheet" href="../assets/css/pill.css?v=3">
+<link rel="stylesheet" href="../assets/css/pill.css?v=4">
+<link rel="stylesheet" href="../assets/css/honey.css?v=2">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<div class="dock" id="dock" data-open="false" data-logo="../assets/work/pill/logo-64.png" data-root="../">
+<div class="dock" id="dock" data-open="false" data-logo="../assets/work/pill/amber/logo-64.png" data-root="../">
   <button class="dock-pill" id="dockBtn" type="button" aria-expanded="false" aria-controls="dockPanel" aria-label="Menu"><span class="dock-faces" id="dockFaces" aria-hidden="true"></span><span class="dock-dots" aria-hidden="true"><i></i><i></i><i></i></span></button>
   <nav class="dock-panel" id="dockPanel" aria-label="Site">
     <ul>
@@ -39,9 +40,10 @@
         <li><a href="#modules"><span class="k">03</span><span>Modules</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
         <li><a href="#input"><span class="k">04</span><span>Keys</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
         <li><a href="#changelog"><span class="k">05</span><span>What's new</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
-        <li><a href="#spec"><span class="k">06</span><span>Spec</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
-        <li><a href="https://apps.microsoft.com/detail/9NPP7XF5Q45S" target="_blank" rel="noopener"><span class="k">07</span><span>Get it on Microsoft Store</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
-        <li><a href="https://vedrino.website/pill-land" target="_blank" rel="noopener"><span class="k">08</span><span>Pill Land on vedrino.website</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
+        <li><a href="#themes"><span class="k">06</span><span>Themes</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
+        <li><a href="#spec"><span class="k">07</span><span>Spec</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
+        <li><a href="https://apps.microsoft.com/detail/9NPP7XF5Q45S" target="_blank" rel="noopener"><span class="k">08</span><span>Get it on Microsoft Store</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
+        <li><a href="https://vedrino.website/pill-land" target="_blank" rel="noopener"><span class="k">09</span><span>Pill Land on vedrino.website</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
     </ul>
     <p class="sep" aria-hidden="true"></p>
     <button class="dock-hint" id="dockHint" type="button"><span>Quick launcher</span><span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>Space</kbd></span></button>
@@ -73,7 +75,7 @@
       <div class="lit" id="lit" aria-hidden="true">
         <div class="lit-logo" id="litLogo">
           <span class="dial"></span><span class="dial dial-b"></span>
-          <img class="lit-img" src="../assets/work/pill/logo-512.webp" srcset="../assets/work/pill/logo-512.webp 512w, ../assets/work/pill/logo-1024.png 1024w" sizes="(min-width: 1100px) 300px, 60vw" alt="" width="512" height="512" fetchpriority="high">
+          <img class="lit-img" src="../assets/work/pill/amber/logo-512.webp" srcset="../assets/work/pill/amber/logo-512.webp 512w, ../assets/work/pill/amber/logo-1024.png 1024w" sizes="(min-width: 1100px) 300px, 60vw" alt="" width="512" height="512" fetchpriority="high">
           <div class="spill hpill" id="heroPill" data-state="0">
             <div class="sface" data-face="0"><span class="art"></span><span class="st"><b>Midnight Drive</b><small>Lo-fi Beats</small></span><span class="eq"><i></i><i></i><i></i><i></i><i></i></span></div>
             <div class="sface" data-face="1"><span class="ring"></span><span class="st"><b>Focus</b><small>Write the report</small></span><span class="mono num">24:59</span></div>
@@ -87,11 +89,11 @@
   </section>
 
   <!-- THE ISLAND, OPEN: a real Store screenshot -->
-  <section class="deskband" id="desk" aria-label="Pill Land on a Windows desktop" data-dock="eq|Midnight Drive|Lo-fi Beats">
+  <section class="deskband" id="desk" aria-label="The Pill Land island" data-dock="bolt|Charging|Plugged in|82%">
     <div class="grid">
       <figure class="hero-shot reveal" id="heroShot">
-        <img src="../assets/work/pill/crop-island-1600.webp" srcset="../assets/work/pill/crop-island-900.webp 900w, ../assets/work/pill/crop-island-1600.webp 1600w" sizes="(min-width: 1300px) 1240px, 92vw" alt="Pill Land open on a Windows desktop: a slim notch with time and battery, a compact timer, and the full island with music, a timer and today's date" width="1600" height="648" decoding="async">
-        <figcaption><span class="mono">01</span> The island, open. Screenshot from the Store listing.</figcaption>
+        <div class="shot-frame"><img src="../assets/work/pill/v4/island-home-1327.webp" srcset="../assets/work/pill/v4/island-home-900.webp 900w, ../assets/work/pill/v4/island-home-1327.webp 1327w" sizes="(min-width: 1300px) 1240px, 92vw" alt="Pill Land 3.0.3 island open on the Home tab: music, a timer, and a date card with live weather, 19 degrees and cloudy" width="1327" height="495" decoding="async"></div>
+        <figcaption><span class="mono">01</span> The island, open, in the Honey theme. Real 3.0.3 screenshot.</figcaption>
       </figure>
     </div>
     <dl class="grid facts-row reveal" style="--i:1">
@@ -103,99 +105,182 @@
     </dl>
   </section>
 
-  <!-- STATES: a working component, not a mockup -->
-  <section class="states" id="states" aria-labelledby="states-h" data-dock="cal|Team sync|in 10 min|Join|10">
+  <!-- PILL: the closed states, real captures -->
+  <section class="states" id="states" aria-labelledby="states-h" data-dock="ring|Focus|Write the report|24:59">
     <div class="grid states-grid">
       <div class="states-copy">
-        <p class="label reveal">States</p>
-        <h2 id="states-h" class="h2 reveal">It changes with your day.</h2>
-        <p class="body reveal">The closed pill shows one thing at a time, the thing that matters now. Pick a state to see it, then look at the top of this page. That pill changes as you read.</p>
-        <div class="tabs reveal" role="tablist" aria-label="Pill states" id="stateTabs">
-          <button role="tab" aria-selected="true" aria-controls="stagePill" data-s="0" id="t0">Playing</button>
-          <button role="tab" aria-selected="false" aria-controls="stagePill" data-s="1" id="t1" tabindex="-1">Focus</button>
-          <button role="tab" aria-selected="false" aria-controls="stagePill" data-s="2" id="t2" tabindex="-1">Meeting</button>
-          <button role="tab" aria-selected="false" aria-controls="stagePill" data-s="3" id="t3" tabindex="-1">Charging</button>
+        <p class="label reveal">The pill</p>
+        <h2 id="states-h" class="h2 reveal">Closed, it shows one thing.</h2>
+        <p class="body reveal">The thing that matters now. Your system at a glance, the time, or the focus countdown. Then look at the top of this page: that pill changes as you read.</p>
+        <div class="seg-h reveal" role="tablist" aria-label="Pill states" data-switch="pillStack" data-cap="pillCap">
+          <button role="tab" aria-selected="true" aria-controls="pillStack">Focus</button>
+          <button role="tab" aria-selected="false" aria-controls="pillStack" tabindex="-1">Clock</button>
+          <button role="tab" aria-selected="false" aria-controls="pillStack" tabindex="-1">System strip</button>
         </div>
-        <ol class="events reveal" id="events">
-          <li class="is-on"><span class="mono">media.play</span>Album art and live bars that move with the music.</li>
-          <li><span class="mono">focus.start</span>The countdown sits right in the pill.</li>
-          <li><span class="mono">calendar.soon</span>Ten minutes out, with a Join button for Teams, Meet and Zoom.</li>
-          <li><span class="mono">power.plugged</span>A crisp bolt and your battery level.</li>
-        </ol>
+        <p class="mono state-cap" id="pillCap" aria-live="polite">focus.start: the countdown sits right in the pill.</p>
       </div>
-      <div class="stage reveal" style="--i:1">
-        <div class="desk" aria-hidden="true"><span class="edge"></span></div>
-        <div class="spill" id="stagePill" role="tabpanel" aria-labelledby="t0" aria-live="polite" data-state="0">
-          <div class="sface" data-face="0"><span class="art"></span><span class="st"><b>Midnight Drive</b><small>Lo-fi Beats</small></span><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></div>
-          <div class="sface" data-face="1"><span class="ring" aria-hidden="true"></span><span class="st"><b>Focus</b><small>Write the report</small></span><span class="mono num">24:59</span></div>
-          <div class="sface" data-face="2"><span class="cal mono" aria-hidden="true">10</span><span class="st"><b>Team sync</b><small>in 10 min</small></span><span class="join">Join</span></div>
-          <div class="sface" data-face="3"><span class="bolt" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M9 1 3 9h4l-1 6 6-8H8z"/></svg></span><span class="st"><b>Charging</b><small>Plugged in</small></span><span class="mono num">82%</span></div>
+      <div class="stage isle reveal" style="--i:1">
+        <div class="stack pill-stack" id="pillStack" data-caps="focus.start: the countdown sits right in the pill.|idle: the time, nothing else.|system: FPS, GPU, CPU, RAM and disk, in one slim strip.">
+          <img class="is-on" src="../assets/work/pill/v4/pill-focus-410.webp" alt="The closed Pill Land pill with a Focus ring and 24:55 left" width="410" height="70" decoding="async">
+          <img src="../assets/work/pill/v4/pill-clock-240.webp" alt="The closed Pill Land pill showing the time, 8:25 PM" width="240" height="64" loading="lazy" decoding="async">
+          <img src="../assets/work/pill/v4/pill-strip-860.webp" alt="The Pill Land system strip with FPS, GPU, CPU, RAM and disk use" width="860" height="70" loading="lazy" decoding="async">
         </div>
-        <p class="stage-note mono">Built in HTML for this page. The real pill is in the screenshots.</p>
+        <p class="stage-note mono">Real captures, actual size.</p>
       </div>
     </div>
   </section>
 
-  <!-- MODULES: an index, not a card grid -->
-  <section class="modules" id="modules" aria-labelledby="mod-h" data-dock="ring|Focus|Write the report|24:59">
+  <!-- MODULES: each one shown with the real screen -->
+  <section class="modules" id="modules" aria-labelledby="mod-h" data-dock="eq|Midnight Drive|Lo-fi Beats">
     <div class="grid mod-head">
       <p class="label reveal">Modules</p>
       <h2 id="mod-h" class="h2 reveal">Hover once. It's all there.</h2>
     </div>
 
-    <div class="grid feature f-a">
+    <div class="grid feature f-wide">
       <div class="f-copy reveal">
         <p class="mono idx">02</p>
-        <h3>Control Center</h3>
-        <p>Brightness, volume, Wi-Fi, Bluetooth and Night Light in one place. No digging through Settings.</p>
+        <h3>The island</h3>
+        <p>Eleven tabs along the top. Here are six of them.</p>
+        <div class="seg-h" role="tablist" aria-label="Island tabs" data-switch="isleStack" data-cap="isleCap">
+          <button role="tab" aria-selected="true" aria-controls="isleStack">Home</button>
+          <button role="tab" aria-selected="false" aria-controls="isleStack" tabindex="-1">Planner</button>
+          <button role="tab" aria-selected="false" aria-controls="isleStack" tabindex="-1">Shield</button>
+          <button role="tab" aria-selected="false" aria-controls="isleStack" tabindex="-1">Capture</button>
+          <button role="tab" aria-selected="false" aria-controls="isleStack" tabindex="-1">System</button>
+          <button role="tab" aria-selected="false" aria-controls="isleStack" tabindex="-1">Alerts</button>
+        </div>
+        <p class="mono state-cap" id="isleCap" aria-live="polite">Music, a timer, the date and live weather.</p>
       </div>
-      <figure class="f-shot reveal" style="--i:1"><img src="../assets/work/pill/crop-control-1600.webp" srcset="../assets/work/pill/crop-control-900.webp 900w, ../assets/work/pill/crop-control-1600.webp 1600w" sizes="(min-width: 1100px) 66vw, 100vw" alt="Pill Land Control Center with display, headphones and Night Light sliders, plus Wi-Fi, Bluetooth, audio and mic toggles" width="1600" height="507" loading="lazy" decoding="async"></figure>
+      <div class="f-shot reveal" style="--i:1">
+        <div class="stack" id="isleStack" data-caps="Music, a timer, the date and live weather.|Type a task in plain words. Today, Next and Habits.|Pick apps and sites to block while you work.|Screenshot, snip, record, camera, mic, PDF and phone share.|CPU, memory and network, live.|Notifications, quiet until you need them.">
+          <figure class="shot-frame is-on"><img src="../assets/work/pill/v4/island-home-1327.webp" srcset="../assets/work/pill/v4/island-home-900.webp 900w, ../assets/work/pill/v4/island-home-1327.webp 1327w" sizes="(min-width: 1100px) 760px, 92vw" alt="Island, Home tab: music, a timer and a date card with live weather" width="1327" height="495" loading="lazy" decoding="async"></figure>
+          <figure class="shot-frame"><img src="../assets/work/pill/v4/island-planner-1327.webp" srcset="../assets/work/pill/v4/island-planner-900.webp 900w, ../assets/work/pill/v4/island-planner-1327.webp 1327w" sizes="(min-width: 1100px) 760px, 92vw" alt="Island, Planner tab with a task box and Today, Next and Habits" width="1327" height="495" loading="lazy" decoding="async"></figure>
+          <figure class="shot-frame"><img src="../assets/work/pill/v4/island-shield-1327.webp" srcset="../assets/work/pill/v4/island-shield-900.webp 900w, ../assets/work/pill/v4/island-shield-1327.webp 1327w" sizes="(min-width: 1100px) 760px, 92vw" alt="Island, Focus Shield tab with blocked apps and websites" width="1327" height="495" loading="lazy" decoding="async"></figure>
+          <figure class="shot-frame"><img src="../assets/work/pill/v4/island-capture-1327.webp" srcset="../assets/work/pill/v4/island-capture-900.webp 900w, ../assets/work/pill/v4/island-capture-1327.webp 1327w" sizes="(min-width: 1100px) 760px, 92vw" alt="Island, Capture tab with screenshot, snip, record, camera, microphone, PDF and quick share" width="1327" height="495" loading="lazy" decoding="async"></figure>
+          <figure class="shot-frame"><img src="../assets/work/pill/v4/island-system-1327.webp" srcset="../assets/work/pill/v4/island-system-900.webp 900w, ../assets/work/pill/v4/island-system-1327.webp 1327w" sizes="(min-width: 1100px) 760px, 92vw" alt="Island, System tab with CPU, memory and network meters" width="1327" height="495" loading="lazy" decoding="async"></figure>
+          <figure class="shot-frame"><img src="../assets/work/pill/v4/island-alerts-1327.webp" srcset="../assets/work/pill/v4/island-alerts-900.webp 900w, ../assets/work/pill/v4/island-alerts-1327.webp 1327w" sizes="(min-width: 1100px) 760px, 92vw" alt="Island, Alerts tab, quiet with no recent alerts" width="1327" height="495" loading="lazy" decoding="async"></figure>
+        </div>
+      </div>
     </div>
 
-    <div class="grid feature f-b">
-      <figure class="f-shot reveal"><img src="../assets/work/pill/crop-focus-1160.webp" srcset="../assets/work/pill/crop-focus-900.webp 900w, ../assets/work/pill/crop-focus-1160.webp 1160w" sizes="(min-width: 1100px) 44vw, 100vw" alt="Pill Land full screen focus view with a 25 minute countdown" width="1160" height="790" loading="lazy" decoding="async"></figure>
-      <div class="f-copy reveal" style="--i:1">
+    <div class="grid feature f-focus">
+      <div class="f-copy reveal">
         <p class="mono idx">03</p>
-        <h3>Focus</h3>
-        <p>Set a timer and get a calm full screen view that keeps you on task. Focus Shield keeps distracting apps and sites away while you work.</p>
+        <h3>Focus mode</h3>
+        <p>Start a session from the pill and the ring counts down. Go full screen for a calm timer, a clock or a stopwatch with laps. Focus Shield keeps distracting apps and sites away.</p>
         <p class="note">Focus blocking is a Pro feature.</p>
       </div>
+      <figure class="f-shot shot-frame reveal" style="--i:1"><img src="../assets/work/pill/v4/fs-focus-1600.webp" srcset="../assets/work/pill/v4/fs-focus-900.webp 900w, ../assets/work/pill/v4/fs-focus-1600.webp 1600w" sizes="(min-width: 1100px) 760px, 92vw" alt="Full screen focus session counting down at 24:58, with pause and reset" width="1600" height="900" loading="lazy" decoding="async"></figure>
+      <ul class="strip reveal" style="--i:2">
+        <li><figure class="shot-frame"><img src="../assets/work/pill/v4/island-focus-900.webp" alt="The island with the focus ring at 24:58" width="900" height="336" loading="lazy" decoding="async"></figure><span class="mono">Ring</span></li>
+        <li><figure class="shot-frame"><img src="../assets/work/pill/v4/fs-clock-900.webp" alt="Full screen clock reading 8:07:57" width="900" height="506" loading="lazy" decoding="async"></figure><span class="mono">Clock</span></li>
+        <li><figure class="shot-frame"><img src="../assets/work/pill/v4/fs-laps-900.webp" alt="Full screen stopwatch with laps" width="900" height="506" loading="lazy" decoding="async"></figure><span class="mono">Laps</span></li>
+      </ul>
     </div>
 
-    <div class="grid feature f-c">
+    <div class="grid feature f-plan">
       <div class="f-copy reveal">
         <p class="mono idx">04</p>
-        <h3>Clipboard and File Shelf</h3>
-        <p>Find anything you copied earlier and pin what you reuse. Park files for a moment, then drop them wherever you need.</p>
+        <h3>Planner</h3>
+        <p>Today, the week ahead and your habits, in a proper window when the island is too small.</p>
+        <div class="seg-h" role="tablist" aria-label="Planner views" data-switch="planStack">
+          <button role="tab" aria-selected="true" aria-controls="planStack">Today</button>
+          <button role="tab" aria-selected="false" aria-controls="planStack" tabindex="-1">Week</button>
+          <button role="tab" aria-selected="false" aria-controls="planStack" tabindex="-1">Habits</button>
+        </div>
       </div>
-      <figure class="f-shot reveal" style="--i:1"><img src="../assets/work/pill/crop-shelf-1600.webp" srcset="../assets/work/pill/crop-shelf-900.webp 900w, ../assets/work/pill/crop-shelf-1600.webp 1600w" sizes="100vw" alt="Pill Land clipboard history next to the file shelf" width="1600" height="525" loading="lazy" decoding="async"></figure>
+      <div class="f-shot reveal" style="--i:1">
+        <div class="stack" id="planStack">
+          <figure class="shot-frame is-on"><img src="../assets/work/pill/v4/planner-today-1232.webp" srcset="../assets/work/pill/v4/planner-today-900.webp 900w, ../assets/work/pill/v4/planner-today-1232.webp 1232w" sizes="(min-width: 1100px) 760px, 92vw" alt="Planner window, Today view with tasks, anytime and done" width="1232" height="898" loading="lazy" decoding="async"></figure>
+          <figure class="shot-frame"><img src="../assets/work/pill/v4/planner-week-1232.webp" srcset="../assets/work/pill/v4/planner-week-900.webp 900w, ../assets/work/pill/v4/planner-week-1232.webp 1232w" sizes="(min-width: 1100px) 760px, 92vw" alt="Planner window, This week view day by day" width="1232" height="898" loading="lazy" decoding="async"></figure>
+          <figure class="shot-frame"><img src="../assets/work/pill/v4/planner-habits-1232.webp" srcset="../assets/work/pill/v4/planner-habits-900.webp 900w, ../assets/work/pill/v4/planner-habits-1232.webp 1232w" sizes="(min-width: 1100px) 760px, 92vw" alt="Planner window, Habits view" width="1232" height="898" loading="lazy" decoding="async"></figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid feature f-pair">
+      <div class="pair reveal">
+        <figure class="shot-frame"><img src="../assets/work/pill/v4/launcher-862.webp" alt="Pill Land quick launcher with search and quick actions: start a focus session, a 10 minute timer, PDF Studio, Planner and Settings" width="862" height="583" loading="lazy" decoding="async"></figure>
+        <div class="f-copy"><p class="mono idx">05</p><h3>Launcher</h3><p>Ctrl, Alt, Space from anywhere. Search apps, windows, commands and simple math.</p></div>
+      </div>
+      <div class="pair reveal" style="--i:1">
+        <figure class="shot-frame"><img src="../assets/work/pill/v4/widgets-1476.webp" srcset="../assets/work/pill/v4/widgets-900.webp 900w, ../assets/work/pill/v4/widgets-1476.webp 1476w" sizes="(min-width: 1100px) 600px, 92vw" alt="Pill Land desktop widgets: focus shield, tools, weather, journal, stopwatch, system meters, quick controls, clock and today's tasks" width="1476" height="1000" loading="lazy" decoding="async"></figure>
+        <div class="f-copy"><p class="mono idx">06</p><h3>Desktop widgets</h3><p>Clock, weather, tasks, a journal and quick controls, pinned to your desktop.</p></div>
+      </div>
+    </div>
+
+    <div class="grid feature f-set">
+      <div class="f-copy reveal">
+        <p class="mono idx">07</p>
+        <h3>Settings</h3>
+        <p>Every option has a home, and you can search them by typing.</p>
+        <div class="seg-h" role="tablist" aria-label="Settings pages" data-switch="setStack">
+          <button role="tab" aria-selected="true" aria-controls="setStack">Appearance</button>
+          <button role="tab" aria-selected="false" aria-controls="setStack" tabindex="-1">Planner and Focus</button>
+        </div>
+      </div>
+      <div class="f-shot reveal" style="--i:1">
+        <div class="stack" id="setStack">
+          <figure class="shot-frame is-on"><img src="../assets/work/pill/v4/settings-appearance-1258.webp" srcset="../assets/work/pill/v4/settings-appearance-900.webp 900w, ../assets/work/pill/v4/settings-appearance-1258.webp 1258w" sizes="(min-width: 1100px) 760px, 92vw" alt="Settings, Appearance page with the theme picker, Honey selected" width="1258" height="925" loading="lazy" decoding="async"></figure>
+          <figure class="shot-frame"><img src="../assets/work/pill/v4/settings-focus-1258.webp" srcset="../assets/work/pill/v4/settings-focus-900.webp 900w, ../assets/work/pill/v4/settings-focus-1258.webp 1258w" sizes="(min-width: 1100px) 760px, 92vw" alt="Settings, Planner and Focus page" width="1258" height="925" loading="lazy" decoding="async"></figure>
+        </div>
+      </div>
     </div>
 
     <div class="grid index-wrap">
       <p class="label reveal">Everything else</p>
       <ol class="index reveal" style="--i:1">
-        <li><span class="mono">05</span><b>Screen Capture</b><span>Your whole screen or one window, in 4K, with sound.</span></li>
-        <li><span class="mono">06</span><b>PDF Studio</b><span>Photos to PDF, join files, pull out pages. On your PC.</span></li>
-        <li><span class="mono">07</span><b>Planner</b><span>Today and tomorrow, habits and a short journal.</span></li>
-        <li><span class="mono">08</span><b>Shortcuts</b><span>Apps, files and folders, one click away.</span></li>
-        <li><span class="mono">09</span><b>Start Menu</b><span>Bring your Start apps in, in one go.</span></li>
-        <li><span class="mono">10</span><b>Media</b><span>Spotify or any player, with live lyrics.</span></li>
-        <li><span class="mono">11</span><b>Picture in Picture</b><span>Float any video over your work.</span></li>
-        <li><span class="mono">12</span><b>Theater Mode</b><span>Dim everything else.</span></li>
-        <li><span class="mono">13</span><b>Ambilight</b><span>A soft glow that matches your video.</span></li>
-        <li><span class="mono">14</span><b>Studio Glass</b><span>A see-through YouTube player.</span></li>
-        <li><span class="mono">15</span><b>Phone to PC</b><span>Scan a code, send files both ways. No cable.</span></li>
-        <li><span class="mono">16</span><b>Desktop Widgets</b><span>Clock, weather, battery, tasks.</span></li>
-        <li><span class="mono">17</span><b>Weather</b><span>Type your city, see the forecast.</span></li>
-        <li><span class="mono">18</span><b>Themes</b><span>10 hand-made looks, glass or solid.</span></li>
-        <li><span class="mono">19</span><b>Eye Care</b><span>Warmer colours, a black and white study mode.</span></li>
-        <li><span class="mono">20</span><b>Notifications</b><span>Neat, and out of your way.</span></li>
-        <li><span class="mono">21</span><b>Stopwatch</b><span>Time anything, right from the pill.</span></li>
-        <li><span class="mono">22</span><b>Tray Menu</b><span>Everything from the corner of your taskbar.</span></li>
-        <li><span class="mono">23</span><b>Clean taskbar</b><span>One tap for a see-through taskbar.</span></li>
-        <li><span class="mono">24</span><b>Search</b><span>Find any setting by typing.</span></li>
-        <li><span class="mono">25</span><b>Bug reports</b><span>A screenshot or short clip in a few clicks.</span></li>
+        <li><span class="mono">08</span><b>Screen Capture</b><span>Your whole screen or one window, in 4K, with sound.</span></li>
+        <li><span class="mono">09</span><b>PDF Studio</b><span>Photos to PDF, join files, pull out pages. On your PC.</span></li>
+        <li><span class="mono">10</span><b>Planner</b><span>Today and tomorrow, habits and a short journal.</span></li>
+        <li><span class="mono">11</span><b>Shortcuts</b><span>Apps, files and folders, one click away.</span></li>
+        <li><span class="mono">12</span><b>Start Menu</b><span>Bring your Start apps in, in one go.</span></li>
+        <li><span class="mono">13</span><b>Media</b><span>Spotify or any player, with live lyrics.</span></li>
+        <li><span class="mono">14</span><b>Picture in Picture</b><span>Float any video over your work.</span></li>
+        <li><span class="mono">15</span><b>Theater Mode</b><span>Dim everything else.</span></li>
+        <li><span class="mono">16</span><b>Ambilight</b><span>A soft glow that matches your video.</span></li>
+        <li><span class="mono">17</span><b>Studio Glass</b><span>A see-through YouTube player.</span></li>
+        <li><span class="mono">18</span><b>Phone to PC</b><span>Scan a code, send files both ways. No cable.</span></li>
+        <li><span class="mono">19</span><b>Desktop Widgets</b><span>Clock, weather, battery, tasks.</span></li>
+        <li><span class="mono">20</span><b>Weather</b><span>Type your city, see the forecast.</span></li>
+        <li><span class="mono">21</span><b>Themes</b><span>10 hand-made looks, glass or solid.</span></li>
+        <li><span class="mono">22</span><b>Eye Care</b><span>Warmer colours, a black and white study mode.</span></li>
+        <li><span class="mono">23</span><b>Notifications</b><span>Neat, and out of your way.</span></li>
+        <li><span class="mono">24</span><b>Stopwatch</b><span>Time anything, right from the pill.</span></li>
+        <li><span class="mono">25</span><b>Tray Menu</b><span>Everything from the corner of your taskbar.</span></li>
+        <li><span class="mono">26</span><b>Clean taskbar</b><span>One tap for a see-through taskbar.</span></li>
+        <li><span class="mono">27</span><b>Search</b><span>Find any setting by typing.</span></li>
+        <li><span class="mono">28</span><b>Bug reports</b><span>A screenshot or short clip in a few clicks.</span></li>
       </ol>
+    </div>
+  </section>
+
+  <!-- THEMES -->
+  <section class="themes" id="themes" aria-labelledby="th-h" data-dock="cal|Themes|Honey is on|Pick|H">
+    <div class="grid th-grid">
+      <div class="th-copy">
+        <p class="label reveal">Themes</p>
+        <h2 id="th-h" class="h2 reveal">Pick a theme. This page wears Honey.</h2>
+        <div class="seg-h reveal" role="tablist" aria-label="Themes" data-switch="themeStack">
+          <button role="tab" aria-selected="true" aria-controls="themeStack">Honey</button>
+          <button role="tab" aria-selected="false" aria-controls="themeStack" tabindex="-1">Onyx</button>
+          <button role="tab" aria-selected="false" aria-controls="themeStack" tabindex="-1">Aurora</button>
+          <button role="tab" aria-selected="false" aria-controls="themeStack" tabindex="-1">Lagoon</button>
+          <button role="tab" aria-selected="false" aria-controls="themeStack" tabindex="-1">Cassis</button>
+          <button role="tab" aria-selected="false" aria-controls="themeStack" tabindex="-1">Ink</button>
+        </div>
+      </div>
+      <div class="th-shot reveal" style="--i:1">
+        <div class="stack" id="themeStack">
+          <figure class="shot-frame is-on"><img src="../assets/work/pill/v4/theme-honey-900.webp" alt="Island Home tab in the Honey theme: black with an amber edge" width="900" height="336" loading="lazy" decoding="async"></figure>
+          <figure class="shot-frame"><img src="../assets/work/pill/v4/theme-onyx-900.webp" alt="Island Home tab in the Onyx theme" width="900" height="336" loading="lazy" decoding="async"></figure>
+          <figure class="shot-frame"><img src="../assets/work/pill/v4/theme-aurora-900.webp" alt="Island Home tab in the Aurora theme" width="900" height="336" loading="lazy" decoding="async"></figure>
+          <figure class="shot-frame"><img src="../assets/work/pill/v4/theme-lagoon-900.webp" alt="Island Home tab in the Lagoon theme" width="900" height="336" loading="lazy" decoding="async"></figure>
+          <figure class="shot-frame"><img src="../assets/work/pill/v4/theme-cassis-900.webp" alt="Island Home tab in the Cassis theme" width="900" height="336" loading="lazy" decoding="async"></figure>
+          <figure class="shot-frame"><img src="../assets/work/pill/v4/theme-ink-900.webp" alt="Island Home tab in the Ink theme" width="900" height="336" loading="lazy" decoding="async"></figure>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -257,7 +342,7 @@
         <div><dt>Platform</dt><dd>Windows 10 and 11, laptops and desktops</dd></div>
         <div><dt>Price</dt><dd>Free during launch</dd></div>
         <div><dt>Pro</dt><dd>Focus blocking for apps and sites</dd></div>
-        <div><dt>Looks</dt><dd>Liquid Glass, Frosted Glass or Solid, 10 themes</dd></div>
+        <div><dt>Looks</dt><dd>Liquid Glass, Frosted Glass or Solid, in themes like Honey, Onyx and Aurora</dd></div>
         <div><dt>Made by</dt><dd>Minimal Studio Lab</dd></div>
         <div><dt>Part of</dt><dd>Phase one of Project <em class="v">Vedrino</em></dd></div>
       </dl>
@@ -282,7 +367,7 @@
     <a class="ul" href="#top">Back to top</a>
   </div>
 </footer>
-<script src="../assets/js/dock.js?v=1" defer></script>
-<script src="../assets/js/pill.js?v=2" defer></script>
+<script src="../assets/js/dock.js?v=2" defer></script>
+<script src="../assets/js/pill.js?v=3" defer></script>
 </body>
 </html>

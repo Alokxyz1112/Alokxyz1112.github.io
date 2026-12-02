@@ -251,3 +251,39 @@ html.js .chart:not(.is-in) .fill{transform:scaleX(0)}
 .toast.is-on{opacity:1;transform:translate(-50%,0)}
 
 @media (prefers-reduced-motion:reduce){.eq i{animation:none;transform:scaleY(.6)}.pl-shot{transform:none}}
+
+/* ---------- v4: Honey ---------- */
+.hero{min-height:0;padding:clamp(128px,18vh,176px) 0 var(--s8)}
+.mega{font-size:clamp(50px,8.2vw,128px)}
+.mega em{color:var(--hx-amber-2,#ffb86e)}
+.journey{border-top:0;padding-top:var(--s6)}
+.journey .line{margin-top:var(--s8)}
+.compare,.tryband,.also,.about,.contact{background:transparent}
+.pl-panel{background:var(--hx-hex),var(--hx-island)}
+.pl-panel::before{left:auto;right:-20%;top:-50%;background:radial-gradient(closest-side,rgba(255,159,69,.22),transparent 70%)}
+.pl-tabs{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s4);margin-top:var(--s7)}
+.pl-tabcap{font-size:13px;color:var(--ink-3)}
+.pl-stack{margin-top:var(--s4)}
+.pl-stack .shot-frame{box-shadow:0 30px 70px -40px #000}
+.phone{border:5px solid #050302;box-shadow:0 0 0 1px var(--rule-2),0 30px 60px -30px #000}
+.ved-phones .phone{border-color:#050302}
+.ved-ui{display:grid;justify-items:center}
+.ved-ui .ved-phones{width:100%}
+.ved-phones .stack img{width:100%}
+.ved-seg{margin-top:var(--s6)}
+.ved-cap{margin-top:var(--s3);font-size:12px;color:var(--ink-3)}
+html:not(.js) #vedStack > :not(:first-child){display:none}
+html:not(.js) .seg-h{display:none}
+.tryband{padding-bottom:var(--s9)}
+.tryband .try{border:1px solid var(--rule-2);border-radius:30px;background:var(--hx-hex),var(--hx-island);padding:clamp(24px,4.4vw,64px);width:min(var(--wrap),100% - 2*var(--gutter))}
+.tray img{box-shadow:0 18px 34px -16px rgba(0,0,0,.8),0 0 30px -14px rgba(255,140,40,.45)}
+.node{background:var(--hx-bg)}
+.node::after{border-color:var(--hx-amber)}
+.st:not(.is-reached) .node img{filter:grayscale(1) brightness(.7)}
+.chart-cap,.matrix-wrap,.matrix thead th,.price-row th,.price-row td{border-color:var(--rule-2)!important}
+.fill{background:var(--hx-fg-3)}
+.fill-pl{background:var(--hx-amber)}
+.track{background:rgba(255,159,69,.08)}
+.field input,.field textarea{background:rgba(0,0,0,.35)}
+.seg input:checked + span{background:var(--hx-amber);color:#1a0f05}
+@media (max-width:900px){.pl-tabs{flex-direction:column;align-items:flex-start}.seg-h button{padding:7px 11px;font-size:13px}}
