@@ -56,7 +56,7 @@ window.SITE = {
       icon: "assets/pillland-logo.webp?v=1",
       featured: true,
       html: true,
-      text: "A Dynamic Island for Windows 10 and 11. A small live pill sits at the top of your screen and shows what's playing, your focus timer, your next meeting with a Join button, and your battery when you plug in. Hover and it opens up into a planner, app shortcuts, desktop widgets, a screen recorder and a PDF studio. Free on the Microsoft Store, no account, no ads, no tracking. It's phase one of the <em>Vedrino</em> project, built by Minimal Studio Lab. Version 3.0.2 is live and 3.0.3 is in Store review.",
+      text: "A Dynamic Island for Windows 10 and 11. A small live pill sits at the top of your screen and shows what's playing, your focus timer, your next meeting with a Join button, and your battery when you plug in. Hover and it opens up into a planner, app shortcuts, desktop widgets, a screen recorder and a PDF studio. Free on the Microsoft Store, no account, no ads, no tracking. It's phase one of the <em>Vedrino</em> project, built by Minimal Studio Lab. Version 3.0.3 is live now.",
       tags: ["Windows 10 and 11", "Microsoft Store", "Free"],
       extraLink: "https://apps.microsoft.com/detail/9NPP7XF5Q45S",
       extraLabel: "Get it on Microsoft Store"
