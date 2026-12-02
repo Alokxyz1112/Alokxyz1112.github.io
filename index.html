@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Yadav Alok. Building what I wish existed.</title>
 <meta name="description" content="I'm Alok. I design, build and ship my own apps. Hobee for Android, Pill Land for Windows, and Vedrino, now in testing.">
-<meta name="theme-color" content="#0b0805">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#f5f3ee">
+<meta name="color-scheme" content="light">
 <link rel="canonical" href="https://alokxyz1112.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Yadav Alok">
@@ -23,8 +23,7 @@
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/base.css?v=3">
 <link rel="stylesheet" href="assets/css/dock.css?v=1">
-<link rel="stylesheet" href="assets/css/site.css?v=4">
-<link rel="stylesheet" href="assets/css/honey.css?v=2">
+<link rel="stylesheet" href="assets/css/site.css?v=5">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -86,7 +85,7 @@
           <div class="rail"><span class="node"><img src="assets/work/pill/amber/logo-256.webp" srcset="assets/work/pill/amber/logo-256.webp 256w, assets/work/pill/amber/logo-512.webp 512w" sizes="72px" alt="" width="72" height="72"></span></div>
           <div class="st-body">
             <p class="st-meta reveal">01 <span>The flagship. Shipped, on Windows.</span></p>
-            <div class="pl-panel isle">
+            <div class="pl-panel">
               <div class="pl-top">
                 <h3 class="pl-name reveal">Pill Land</h3>
                 <div class="pl-side reveal" style="--i:1">
@@ -115,7 +114,7 @@
                 <figure class="shot-frame"><img src="assets/work/pill/v4/island-capture-1327.webp" srcset="assets/work/pill/v4/island-capture-900.webp 900w, assets/work/pill/v4/island-capture-1327.webp 1327w" sizes="(min-width: 1300px) 1000px, 88vw" alt="Pill Land island, Capture tab: screenshot, snip, record, camera, microphone, PDF and quick share" width="1327" height="495" loading="lazy" decoding="async"></figure>
                 <figure class="shot-frame"><img src="assets/work/pill/v4/island-focus-1327.webp" srcset="assets/work/pill/v4/island-focus-900.webp 900w, assets/work/pill/v4/island-focus-1327.webp 1327w" sizes="(min-width: 1300px) 1000px, 88vw" alt="Pill Land island with a running focus ring at 24:58" width="1327" height="495" loading="lazy" decoding="async"></figure>
               </div>
-              <p class="pl-meta reveal">Windows 10 and 11. Free during launch. No account, no ads, no tracking. Version 3.0.3. Real screenshots in the Honey theme.</p>
+              <p class="pl-meta reveal">Windows 10 and 11. Free during launch. No account, no ads, no tracking. Version 3.0.3. Real 3.0.3 screenshots.</p>
             </div>
           </div>
         </li>
@@ -285,28 +284,13 @@
         <h3 class="try-h">Try it. Tell me what's wrong.</h3>
         <p class="body"><em class="v">Vedrino</em> is in testing on Android. Ask for an invite, or send what you'd change. I read every note.</p>
       </div>
-      <!-- PLACEHOLDER: feedback destination not wired yet. Set data-endpoint and action once Alok picks a service. -->
-      <form class="try-form reveal" id="tryForm" style="--i:1" action="#FEEDBACK_ENDPOINT_PLACEHOLDER" method="post" data-endpoint="" novalidate>
-        <div class="seg" role="radiogroup" aria-label="What would you like to do?">
-          <label><input type="radio" name="kind" value="beta" checked><span>Join the beta</span></label>
-          <label><input type="radio" name="kind" value="feedback"><span>Send feedback</span></label>
+      <div class="try-form reveal" style="--i:1">
+        <p class="body">Two ways in. Both open an email to me.</p>
+        <div class="actions">
+          <a class="btn btn-solid" href="mailto:Alok920037@gmail.com?subject=Vedrino%20beta%20invite&amp;body=Hi%20Alok%2C%20I'd%20like%20to%20try%20the%20Vedrino%20beta.%0A%0AMy%20phone%3A%20">Ask for a beta invite <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
+          <a class="btn btn-ghost" href="mailto:Alok920037@gmail.com?subject=Vedrino%20feedback">Send feedback</a>
         </div>
-        <div class="field">
-          <label for="f-email">Email</label>
-          <input id="f-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
-        </div>
-        <div class="field">
-          <label for="f-phone">Phone <span class="opt">optional</span></label>
-          <input id="f-phone" name="device" type="text" autocomplete="off" placeholder="Pixel 8, Galaxy A54...">
-        </div>
-        <div class="field">
-          <label for="f-msg">Note <span class="opt">optional</span></label>
-          <textarea id="f-msg" name="message" rows="3" placeholder="What would make it better for you?"></textarea>
-        </div>
-        <button class="btn btn-solid" type="submit">Send <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></button>
-        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-        <p class="form-draft">Draft: this form isn't connected yet.</p>
-      </form>
+      </div>
     </div>
   </section>
 
