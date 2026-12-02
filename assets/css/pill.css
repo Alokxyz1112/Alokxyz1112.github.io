@@ -23,8 +23,8 @@ body{background:var(--bg);color:var(--fg);font-size:16px}
 .back:hover{color:var(--fg)}
 .back:hover svg{transform:translateX(-3px)}
 .wordmark{display:inline-flex;align-items:center;gap:10px;font-weight:600;text-decoration:none;letter-spacing:-.01em;margin-left:var(--s3);padding-left:var(--s5);border-left:1px solid var(--hair-2)}
-.mark{display:inline-flex;align-items:center;justify-content:flex-end;width:30px;height:12px;border-radius:999px;background:var(--bg-3);border:1px solid var(--hair-2);padding:0 2px}
-.mark i{width:6px;height:6px;border-radius:50%;background:var(--live)}
+.wordmark .pl-logo{width:32px;height:32px;flex:none;filter:drop-shadow(0 4px 10px rgba(0,0,0,.5))}
+.wordmark{gap:10px}
 .bar nav{display:flex;gap:2px;margin-left:auto}
 .bar nav a{padding:6px 10px;border-radius:6px;color:var(--fg-3);text-decoration:none;transition:color var(--d-s) var(--ease-out),background-color var(--d-s) var(--ease-out)}
 .bar nav a:hover{color:var(--fg);background:var(--bg-3)}
