@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pill Land. A Dynamic Island for Windows 10 and 11.</title>
+<meta name="description" content="Pill Land puts a live pill at the top of your Windows screen: music, focus timers, your next meeting and battery. Hover and it opens into controls, a planner and tools. Free during launch on the Microsoft Store.">
+<meta name="theme-color" content="#050505">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://alokxyz1112.github.io/pill-land/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pill Land. A Dynamic Island for Windows.">
+<meta property="og:description" content="A live pill at the top of your screen. Hover, and it opens into everything you need.">
+<meta property="og:url" content="https://alokxyz1112.github.io/pill-land/">
+<meta property="og:image" content="https://alokxyz1112.github.io/assets/og-pill-land.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/face-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="preload" href="../assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/base.css?v=1">
+<link rel="stylesheet" href="../assets/css/pill.css?v=1">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar" id="bar">
+  <div class="bar-in">
+    <a class="back" href="../#pill-land"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3.5 5.5 8l4.5 4.5"/></svg><span>Yadav Alok</span></a>
+    <a class="wordmark" href="#top" aria-label="Pill Land, back to top"><span class="mark" aria-hidden="true"><i></i></span>Pill Land</a>
+    <nav aria-label="Page">
+      <a href="#states">States</a>
+      <a href="#modules">Modules</a>
+      <a href="#input">Input</a>
+      <a href="#spec">Spec</a>
+    </nav>
+    <a class="bar-cta" href="https://apps.microsoft.com/detail/9NPP7XF5Q45S" target="_blank" rel="noopener">Get it</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO: the product is the hero -->
+  <section class="hero" id="top" aria-labelledby="h1">
+    <div class="grid hero-grid">
+      <div class="hero-copy">
+        <p class="release reveal"><span class="live" aria-hidden="true"></span><span class="mono">v3.0.3</span><span>is live on the Microsoft Store</span></p>
+        <h1 id="h1" class="reveal" style="--i:1">The top of your screen, put&nbsp;to&nbsp;work.</h1>
+        <p class="lede reveal" style="--i:2">Pill Land is a Dynamic Island for Windows. Music, timers and what's next in your day sit in one black pill, right where you already look. Hover and it opens up.</p>
+        <div class="cta reveal" style="--i:3">
+          <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9NPP7XF5Q45S" target="_blank" rel="noopener">Get it on Microsoft Store<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
+          <a class="btn btn-line" href="#modules">See what's inside</a>
+        </div>
+        <p class="hint reveal" style="--i:4"><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>Space</kbd><span>opens the quick launcher from anywhere</span></p>
+      </div>
+      <figure class="hero-shot reveal" style="--i:2" id="heroShot">
+        <img src="../assets/work/pill/crop-island-1600.webp" srcset="../assets/work/pill/crop-island-900.webp 900w, ../assets/work/pill/crop-island-1600.webp 1600w" sizes="(min-width: 1100px) 62vw, 100vw" alt="Pill Land open on a Windows desktop: a slim notch with time and battery, a compact timer, and the full island with music, a timer and today's date" width="1600" height="648" fetchpriority="high" decoding="async">
+        <figcaption><span class="mono">01</span> The island, open. Screenshot from the Store listing.</figcaption>
+      </figure>
+    </div>
+    <dl class="grid facts-row reveal" style="--i:5">
+      <div><dt>Runs on</dt><dd>Windows 10 and 11</dd></div>
+      <div><dt>Price</dt><dd>Free during launch</dd></div>
+      <div><dt>Account</dt><dd>None needed</dd></div>
+      <div><dt>Ads and tracking</dt><dd>None</dd></div>
+      <div><dt>Your data</dt><dd>Stays on your PC</dd></div>
+    </dl>
+  </section>
+
+  <!-- STATES: a working component, not a mockup -->
+  <section class="states" id="states" aria-labelledby="states-h">
+    <div class="grid states-grid">
+      <div class="states-copy">
+        <p class="label reveal">States</p>
+        <h2 id="states-h" class="h2 reveal">It changes with your day.</h2>
+        <p class="body reveal">The closed pill shows one thing at a time, the thing that matters now. Pick a state to see it.</p>
+        <div class="tabs reveal" role="tablist" aria-label="Pill states" id="stateTabs">
+          <button role="tab" aria-selected="true" aria-controls="stagePill" data-s="0" id="t0">Playing</button>
+          <button role="tab" aria-selected="false" aria-controls="stagePill" data-s="1" id="t1" tabindex="-1">Focus</button>
+          <button role="tab" aria-selected="false" aria-controls="stagePill" data-s="2" id="t2" tabindex="-1">Meeting</button>
+          <button role="tab" aria-selected="false" aria-controls="stagePill" data-s="3" id="t3" tabindex="-1">Charging</button>
+        </div>
+        <ol class="events reveal" id="events">
+          <li class="is-on"><span class="mono">media.play</span>Album art and live bars that move with the music.</li>
+          <li><span class="mono">focus.start</span>The countdown sits right in the pill.</li>
+          <li><span class="mono">calendar.soon</span>Ten minutes out, with a Join button for Teams, Meet and Zoom.</li>
+          <li><span class="mono">power.plugged</span>A crisp bolt and your battery level.</li>
+        </ol>
+      </div>
+      <div class="stage reveal" style="--i:1">
+        <div class="desk" aria-hidden="true"><span class="edge"></span></div>
+        <div class="spill" id="stagePill" role="tabpanel" aria-labelledby="t0" aria-live="polite" data-state="0">
+          <div class="sface" data-face="0"><span class="art"></span><span class="st"><b>Midnight Drive</b><small>Lo-fi Beats</small></span><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <div class="sface" data-face="1"><span class="ring" aria-hidden="true"></span><span class="st"><b>Focus</b><small>Write the report</small></span><span class="mono num">24:59</span></div>
+          <div class="sface" data-face="2"><span class="cal mono" aria-hidden="true">10</span><span class="st"><b>Team sync</b><small>in 10 min</small></span><span class="join">Join</span></div>
+          <div class="sface" data-face="3"><span class="bolt" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M9 1 3 9h4l-1 6 6-8H8z"/></svg></span><span class="st"><b>Charging</b><small>Plugged in</small></span><span class="mono num">82%</span></div>
+        </div>
+        <p class="stage-note mono">Built in HTML for this page. The real pill is in the screenshots.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULES: an index, not a card grid -->
+  <section class="modules" id="modules" aria-labelledby="mod-h">
+    <div class="grid mod-head">
+      <p class="label reveal">Modules</p>
+      <h2 id="mod-h" class="h2 reveal">Hover once. It's all there.</h2>
+    </div>
+
+    <div class="grid feature f-a">
+      <div class="f-copy reveal">
+        <p class="mono idx">02</p>
+        <h3>Control Center</h3>
+        <p>Brightness, volume, Wi-Fi, Bluetooth and Night Light in one place. No digging through Settings.</p>
+      </div>
+      <figure class="f-shot reveal" style="--i:1"><img src="../assets/work/pill/crop-control-1600.webp" srcset="../assets/work/pill/crop-control-900.webp 900w, ../assets/work/pill/crop-control-1600.webp 1600w" sizes="(min-width: 1100px) 66vw, 100vw" alt="Pill Land Control Center with display, headphones and Night Light sliders, plus Wi-Fi, Bluetooth, audio and mic toggles" width="1600" height="507" loading="lazy" decoding="async"></figure>
+    </div>
+
+    <div class="grid feature f-b">
+      <figure class="f-shot reveal"><img src="../assets/work/pill/crop-focus-1160.webp" srcset="../assets/work/pill/crop-focus-900.webp 900w, ../assets/work/pill/crop-focus-1160.webp 1160w" sizes="(min-width: 1100px) 44vw, 100vw" alt="Pill Land full screen focus view with a 25 minute countdown" width="1160" height="790" loading="lazy" decoding="async"></figure>
+      <div class="f-copy reveal" style="--i:1">
+        <p class="mono idx">03</p>
+        <h3>Focus</h3>
+        <p>Set a timer and get a calm full screen view that keeps you on task. Focus Shield keeps distracting apps and sites away while you work.</p>
+        <p class="note">Focus blocking is a Pro feature.</p>
+      </div>
+    </div>
+
+    <div class="grid feature f-c">
+      <div class="f-copy reveal">
+        <p class="mono idx">04</p>
+        <h3>Clipboard and File Shelf</h3>
+        <p>Find anything you copied earlier and pin what you reuse. Park files for a moment, then drop them wherever you need.</p>
+      </div>
+      <figure class="f-shot reveal" style="--i:1"><img src="../assets/work/pill/crop-shelf-1600.webp" srcset="../assets/work/pill/crop-shelf-900.webp 900w, ../assets/work/pill/crop-shelf-1600.webp 1600w" sizes="100vw" alt="Pill Land clipboard history next to the file shelf" width="1600" height="525" loading="lazy" decoding="async"></figure>
+    </div>
+
+    <div class="grid index-wrap">
+      <p class="label reveal">Everything else</p>
+      <ol class="index reveal" style="--i:1">
+        <li><span class="mono">05</span><b>Screen Capture</b><span>Your whole screen or one window, in 4K, with sound.</span></li>
+        <li><span class="mono">06</span><b>PDF Studio</b><span>Photos to PDF, join files, pull out pages. On your PC.</span></li>
+        <li><span class="mono">07</span><b>Planner</b><span>Today and tomorrow, habits and a short journal.</span></li>
+        <li><span class="mono">08</span><b>Shortcuts</b><span>Apps, files and folders, one click away.</span></li>
+        <li><span class="mono">09</span><b>Start Menu</b><span>Bring your Start apps in, in one go.</span></li>
+        <li><span class="mono">10</span><b>Media</b><span>Spotify or any player, with live lyrics.</span></li>
+        <li><span class="mono">11</span><b>Picture in Picture</b><span>Float any video over your work.</span></li>
+        <li><span class="mono">12</span><b>Theater Mode</b><span>Dim everything else.</span></li>
+        <li><span class="mono">13</span><b>Ambilight</b><span>A soft glow that matches your video.</span></li>
+        <li><span class="mono">14</span><b>Studio Glass</b><span>A see-through YouTube player.</span></li>
+        <li><span class="mono">15</span><b>Phone to PC</b><span>Scan a code, send files both ways. No cable.</span></li>
+        <li><span class="mono">16</span><b>Desktop Widgets</b><span>Clock, weather, battery, tasks.</span></li>
+        <li><span class="mono">17</span><b>Weather</b><span>Type your city, see the forecast.</span></li>
+        <li><span class="mono">18</span><b>Themes</b><span>10 hand-made looks, glass or solid.</span></li>
+        <li><span class="mono">19</span><b>Eye Care</b><span>Warmer colours, a black and white study mode.</span></li>
+        <li><span class="mono">20</span><b>Notifications</b><span>Neat, and out of your way.</span></li>
+        <li><span class="mono">21</span><b>Stopwatch</b><span>Time anything, right from the pill.</span></li>
+        <li><span class="mono">22</span><b>Tray Menu</b><span>Everything from the corner of your taskbar.</span></li>
+        <li><span class="mono">23</span><b>Clean taskbar</b><span>One tap for a see-through taskbar.</span></li>
+        <li><span class="mono">24</span><b>Search</b><span>Find any setting by typing.</span></li>
+        <li><span class="mono">25</span><b>Bug reports</b><span>A screenshot or short clip in a few clicks.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- INPUT: how you drive it -->
+  <section class="input" id="input" aria-labelledby="in-h">
+    <div class="grid input-grid">
+      <div>
+        <p class="label reveal">Input</p>
+        <h2 id="in-h" class="h2 reveal">Learn it in a minute.</h2>
+      </div>
+      <table class="keys reveal" style="--i:1">
+        <caption class="sr">Ways to use Pill Land</caption>
+        <tbody>
+          <tr><th scope="row"><span class="gesture">Hover</span></th><td>Opens the island</td></tr>
+          <tr><th scope="row"><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>Space</kbd></th><td>Quick launcher, from anywhere</td></tr>
+          <tr><th scope="row"><span class="gesture">Scroll on the pill</span></th><td>Volume</td></tr>
+          <tr><th scope="row"><span class="gesture">Middle click</span></th><td>Mute</td></tr>
+          <tr><th scope="row"><span class="gesture">Drag onto the pill</span></th><td>Pin an app or shortcut</td></tr>
+          <tr><th scope="row"><span class="gesture">Type in Settings</span></th><td>Find any option</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SPEC -->
+  <section class="spec" id="spec" aria-labelledby="spec-h">
+    <div class="grid spec-grid">
+      <div>
+        <p class="label reveal">Spec</p>
+        <h2 id="spec-h" class="h2 reveal">Small, local, yours.</h2>
+        <p class="body reveal">Everything stays on your PC. No account, no ads, no tracking.</p>
+      </div>
+      <dl class="spec-list reveal" style="--i:1">
+        <div><dt>Version</dt><dd class="mono">3.0.3</dd></div>
+        <div><dt>Platform</dt><dd>Windows 10 and 11, laptops and desktops</dd></div>
+        <div><dt>Price</dt><dd>Free during launch</dd></div>
+        <div><dt>Pro</dt><dd>Focus blocking for apps and sites</dd></div>
+        <div><dt>Looks</dt><dd>Liquid Glass, Frosted Glass or Solid, 10 themes</dd></div>
+        <div><dt>Made by</dt><dd>Minimal Studio Lab</dd></div>
+        <div><dt>Part of</dt><dd>Phase one of Project <em class="v">Vedrino</em></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- CLOSE -->
+  <section class="close" aria-labelledby="close-h">
+    <div class="grid close-grid">
+      <h2 id="close-h" class="close-h reveal">Put it at the top of your screen.</h2>
+      <div class="close-act reveal" style="--i:1">
+        <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9NPP7XF5Q45S" target="_blank" rel="noopener">Get it on Microsoft Store<svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
+        <p class="close-links"><a class="ul" href="https://vedrino.website/pill-land" target="_blank" rel="noopener">Pill Land on vedrino.website</a><a class="ul" href="../#compare">How it compares</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="grid foot-in">
+    <p>Pill Land is made by <a class="ul" href="../">Yadav Alok</a>. Dynamic Island is a trademark of Apple Inc. Pill Land isn't affiliated with Apple.</p>
+    <a class="ul" href="#top">Back to top</a>
+  </div>
+</footer>
+<script src="../assets/js/pill.js?v=1" defer></script>
+</body>
+</html>

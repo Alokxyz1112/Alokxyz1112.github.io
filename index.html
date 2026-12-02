@@ -3,86 +3,441 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Yadav Alok</title>
-<meta name="description" content="Yadav Alok. Building simple, clean Android apps. Maker of Hobee.">
-<meta name="theme-color" content="#0a0a0b">
+<title>Yadav Alok. Building what I wish existed.</title>
+<meta name="description" content="I'm Alok. I design, build and ship my own apps. Hobee for Android, Pill Land for Windows, and Vedrino, now in testing.">
+<meta name="theme-color" content="#f5f3ee">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://alokxyz1112.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Yadav Alok">
-<meta property="og:description" content="Building simple, clean Android apps. Maker of Hobee.">
+<meta property="og:description" content="Building what I wish existed. Hobee, Pill Land, and Vedrino next.">
 <meta property="og:url" content="https://alokxyz1112.github.io/">
-<meta property="og:image" content="https://alokxyz1112.github.io/assets/og.png">
+<meta property="og:image" content="https://alokxyz1112.github.io/assets/og-2026.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/face-32.png?v=4" sizes="32x32" type="image/png">
 <link rel="icon" href="assets/face-48.png?v=4" sizes="48x48" type="image/png">
-<link rel="manifest" href="site.webmanifest?v=4">
+<link rel="manifest" href="site.webmanifest?v=5">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=4">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=32">
+<link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/base.css?v=1">
+<link rel="stylesheet" href="assets/css/site.css?v=1">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
-<div class="glow" aria-hidden="true"></div>
-<header class="nav glass">
-  <a href="#top" class="logo" aria-label="Home"><span class="navav" id="navAv"></span><span id="navLogo" hidden>AY</span></a>
-  <nav><a href="#about">About</a><a href="#now">Now</a><a href="#work">Work</a><a href="#contact">Contact</a><a href="cv/" class="navcv">CV</a></nav>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Yadav Alok, back to top">
+      <img src="assets/work/alok-320.webp" alt="" width="28" height="28">
+      <span>Yadav Alok</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#journey">Journey</a>
+      <a href="#pill-land">Pill Land</a>
+      <a href="#compare">Compare</a>
+      <a href="#vedrino"><em class="v">Vedrino</em></a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cv" href="cv/">CV</a>
+    </nav>
+  </div>
+  <span class="progress" aria-hidden="true"></span>
 </header>
+
 <main id="main">
+
+  <!-- HERO -->
   <section class="hero" id="top">
-    <div class="stage reveal" id="stage">
-      <div class="avatar tilt" id="avatar"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="hello reveal">Hi, I'm Alok.</p>
+        <h1 class="reveal" style="--i:1">Building what I wish existed.</h1>
+        <p class="lede reveal" style="--i:2">I design, code and ship my own apps, solo. Two are out in the world. The third is in testing.</p>
+        <div class="actions reveal" style="--i:3">
+          <a class="btn btn-solid" href="#pill-land">See Pill Land <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
+          <a class="btn btn-ghost" href="#journey">The story so far</a>
+        </div>
+      </div>
+
+      <!-- Signature: a working pill, in the spirit of Pill Land -->
+      <div class="hero-pill reveal" style="--i:2" aria-hidden="true">
+        <div class="pill" id="heroPill" data-state="0">
+          <div class="pill-face" data-face="0">
+            <span class="art"></span>
+            <span class="pill-text"><b>Midnight Drive</b><small>Lo-fi Beats</small></span>
+            <span class="eq"><i></i><i></i><i></i><i></i></span>
+          </div>
+          <div class="pill-face" data-face="1">
+            <span class="ring"></span>
+            <span class="pill-text"><b>Focus</b><small>Deep work</small></span>
+            <span class="mono">24:59</span>
+          </div>
+          <div class="pill-face" data-face="2">
+            <span class="cal">10</span>
+            <span class="pill-text"><b>Design review</b><small>in 10 min</small></span>
+            <span class="join">Join</span>
+          </div>
+          <div class="pill-face" data-face="3">
+            <span class="bolt"><svg viewBox="0 0 16 16"><path d="M9 1 3 9h4l-1 6 6-8H8z"/></svg></span>
+            <span class="pill-text"><b>Charging</b><small>Plugged in</small></span>
+            <span class="mono">82%</span>
+          </div>
+        </div>
+        <p class="pill-cap">This is how Pill Land lives on your screen.</p>
+      </div>
     </div>
-    <p class="eyebrow reveal" id="heroName"></p>
-    <h1 class="reveal"><span id="typed"></span><span class="caret" aria-hidden="true"></span></h1>
-    <p class="lead reveal" id="tagline"></p>
-    <div class="cta reveal">
-      <a class="btn primary magnetic" href="#work">See my work</a>
-      <a class="btn magnetic" href="cv/">View my CV</a>
-      <a class="btn magnetic" href="cv/Yadav-Alok-CV.pdf" download="Yadav-Alok-CV.pdf"><svg class="dlico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download CV</a>
-      <a class="btn lihero magnetic" href="https://www.linkedin.com/in/yadav-alok-0112b1311" target="_blank" rel="noopener"><img class="lg bico" src="assets/logos/linkedin.svg?v=1" alt="" width="18" height="18" style="--tg:10,102,194">LinkedIn</a>
-      <a class="btn magnetic" id="ghBtn" target="_blank" rel="noopener">GitHub</a>
-    </div>
-    <div class="icons reveal" id="heroIcons"></div>
   </section>
-  <section id="building" class="section"><div class="glass card build reveal tilt">
-    <span class="badge"><span class="dot"></span>In development</span>
-    <h2>Now building</h2>
-    <p>A new productivity app. Modern, fast, and built to go head to head with the big players. Chat, calls, photo sharing, timers and focus tools: the everyday things the big apps offer, built for speed.</p>
-    <p class="solo">I'm building it solo. The design, the code and the debugging are all me.</p>
-    <ol class="road">
-      <li><span class="when">Late Nov or early Dec 2026</span><span class="what">Beta testing</span></li>
-      <li><span class="when">Jan or Feb 2027</span><span class="what">Public launch</span></li>
-    </ol>
-    <a class="beta" href="mailto:Alok920037@gmail.com?subject=Early%20beta%20access">Want early beta access? Email me →</a>
-  </div></section>
-  <section id="about" class="section"><h2 class="reveal">About</h2><div class="about reveal"><div class="aboutpic glass" id="aboutPic"></div><div class="glass card" id="aboutText"></div></div></section>
-  <section id="now" class="section"><h2 class="reveal">Now</h2><ol class="timeline" id="timeline"></ol></section>
-  <section id="work" class="section"><h2 class="reveal">Things I've built</h2><div class="grid" id="projects"></div>
-    <h3 class="reveal sub">Tools I use</h3><ul class="tools reveal" id="skills"></ul></section>
-  <section id="contact" class="section">
-    <div class="chead reveal"><p class="eyebrow">Contact</p><h2 class="cbig">Let's talk.</h2><p class="csub"><span class="csd">Got an idea, a question, or just want to say hi? Pick whatever's easiest for you.</span><span class="csm">Got an idea or just want to say hi? Tap one below, I'd love to hear from you.</span></p></div>
-    <div class="mcon reveal" aria-label="Contact links">
-      <a class="mc mc-mail" href="https://mail.google.com/mail/?view=cm&fs=1&to=Alok920037@gmail.com" target="_blank" rel="noopener" aria-label="Email me in Gmail" style="--tg:234,67,53"><span class="mcg"><img src="assets/logos/gmail.svg?v=1" alt="" width="40" height="40"></span><span class="mcl">Email</span></a>
-      <a class="mc mc-li" href="https://www.linkedin.com/in/yadav-alok-0112b1311" target="_blank" rel="noopener" aria-label="LinkedIn" style="--tg:10,102,194"><span class="mcg"><img src="assets/logos/linkedin.svg?v=1" alt="" width="40" height="40"></span><span class="mcl">LinkedIn</span></a>
-      <a class="mc mc-gh" href="https://github.com/Alokxyz1112" target="_blank" rel="noopener" aria-label="GitHub" style="--tg:200,210,230"><span class="mcg"><img src="assets/logos/github.svg?v=1" alt="" width="40" height="40"></span><span class="mcl">GitHub</span></a>
+
+  <!-- JOURNEY -->
+  <section class="journey" id="journey" aria-labelledby="journey-h">
+    <div class="wrap">
+      <h2 id="journey-h" class="sec-h reveal">Three apps. One direction.</h2>
+      <ol class="path" id="path">
+        <li class="stop reveal" style="--i:0">
+          <a href="#first-app">
+            <span class="n">01</span>
+            <span class="stop-name"><span data-first-app>Hobee</span></span>
+            <span class="stop-what">My first shipped app. Android.</span>
+            <span class="stop-tag">Shipped</span>
+          </a>
+        </li>
+        <li class="stop reveal" style="--i:1">
+          <a href="#pill-land">
+            <span class="n">02</span>
+            <span class="stop-name">Pill Land</span>
+            <span class="stop-what">A Dynamic Island for Windows.</span>
+            <span class="stop-tag">Shipped. Version 3.0.3</span>
+          </a>
+        </li>
+        <li class="stop reveal" style="--i:2">
+          <a href="#vedrino">
+            <span class="n">03</span>
+            <span class="stop-name"><em class="v">Vedrino</em></span>
+            <span class="stop-what">The next phase. Coming to your phone.</span>
+            <span class="stop-tag">In testing</span>
+          </a>
+        </li>
+      </ol>
+      <span class="path-line" aria-hidden="true"><span></span></span>
     </div>
-    <div class="cgrid">
-      <div class="ctile glass tilt reveal t-mail"><span class="cico lgw" style="--tg:234,67,53"><img class="lg" src="assets/logos/gmail.svg?v=1" alt="" width="44" height="44" style="--tg:234,67,53"></span><h3>Email</h3><a class="caddr" href="mailto:Alok920037@gmail.com">Alok920037@gmail.com</a>
-        <div class="cact"><a class="btn primary magnetic" href="mailto:Alok920037@gmail.com">Email me</a><a class="ibtn" href="https://mail.google.com/mail/?view=cm&fs=1&to=Alok920037@gmail.com" target="_blank" rel="noopener" aria-label="Open in Gmail" title="Open in Gmail"><img class="lg bico" src="assets/logos/gmail.svg?v=1" alt="" width="22" height="22" style="--tg:234,67,53"></a><button class="ibtn" type="button" data-copy="Alok920037@gmail.com" data-label="Email" aria-label="Copy email" title="Copy email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg></button></div></div>
-      <div class="ctile glass tilt reveal t-li"><span class="cico lgw" style="--tg:10,102,194"><img class="lg" src="assets/logos/linkedin.svg?v=1" alt="" width="44" height="44" style="--tg:10,102,194"></span><h3>LinkedIn</h3>
-        <div class="libody"><div class="lipic"><img src="assets/avatar-small.jpg?v=1" alt="Yadav Alok" loading="lazy"></div><div><div class="liname">Yadav Alok</div><div class="lihead">B.Tech Biotechnology · Bioinformatics &amp; Computational Biology</div></div></div>
-        <div class="cact"><a class="btn libtn magnetic" href="https://www.linkedin.com/in/yadav-alok-0112b1311" target="_blank" rel="noopener">Connect on LinkedIn</a><button class="ibtn" type="button" data-copy="https://www.linkedin.com/in/yadav-alok-0112b1311" data-label="LinkedIn link" aria-label="Copy LinkedIn link" title="Copy LinkedIn link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg></button></div></div>
-      <div class="ctile glass tilt reveal t-gh"><span class="cico lgw" style="--tg:200,210,230"><img class="lg" src="assets/logos/github.svg?v=1" alt="" width="44" height="44" style="--tg:200,210,230"></span><h3>GitHub</h3><a class="caddr" href="https://github.com/Alokxyz1112" target="_blank" rel="noopener">@Alokxyz1112</a><p class="cnote">My code and side projects live here.</p>
-        <div class="cact"><a class="btn magnetic" href="https://github.com/Alokxyz1112" target="_blank" rel="noopener">View profile</a></div></div>
-    </div>    <p class="cdl reveal"><a class="cdlink" href="cv/Yadav-Alok-CV.pdf" download="Yadav-Alok-CV.pdf"><svg class="dlico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download my CV (PDF)</a></p>
+  </section>
+
+  <!-- 01 FIRST APP -->
+  <section class="first" id="first-app" aria-labelledby="first-h">
+    <div class="wrap first-grid">
+      <div class="first-copy">
+        <p class="chap reveal">01 <span>Where it started</span></p>
+        <h2 id="first-h" class="proj-name reveal"><img src="assets/hobee-logo.webp?v=1" alt="" width="56" height="56"><span data-first-app>Hobee</span></h2>
+        <p class="proj-line reveal">A cleaner way to read Reddit.</p>
+        <p class="body reveal">Text posts read nicely, not just images. Check a profile and the same post shared in ten places shows up once, so you see what someone is actually about. No ads, no tracking.</p>
+        <ul class="facts reveal">
+          <li><b>Deep Search</b> pulls a full profile history together.</li>
+          <li><b>Live, archive or removed</b>, labelled on every post.</li>
+          <li><b>Original quality</b> when you view or save.</li>
+        </ul>
+        <div class="actions reveal">
+          <a class="btn btn-solid" href="https://github.com/Alokxyz1112/hobee/releases/latest" target="_blank" rel="noopener">Download APK</a>
+          <a class="btn btn-ghost" href="https://github.com/Alokxyz1112/hobee" target="_blank" rel="noopener">View on GitHub</a>
+        </div>
+      </div>
+      <div class="phones reveal" style="--i:1">
+        <figure class="phone p1"><img src="assets/work/hobee/home-560.webp" alt="Hobee home screen with a log in button" width="560" height="1244" loading="lazy" decoding="async"></figure>
+        <figure class="phone p2"><img src="assets/work/hobee/deep-560.webp" alt="Hobee Deep Search results shown as a photo grid" width="560" height="1244" loading="lazy" decoding="async"></figure>
+        <figure class="phone p3"><img src="assets/work/hobee/viewer-560.webp" alt="Hobee full screen viewer showing a flower photo" width="560" height="1244" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 PILL LAND (flagship) -->
+  <section class="pl" id="pill-land" aria-labelledby="pl-h">
+    <div class="wrap pl-head">
+      <p class="chap chap-night reveal">02 <span>The flagship</span></p>
+      <h2 id="pl-h" class="pl-title reveal"><span class="mark" aria-hidden="true"><i></i></span>Pill Land</h2>
+      <p class="pl-line reveal" style="--i:1">A Dynamic Island for Windows.</p>
+      <p class="pl-sub reveal" style="--i:2">A live pill at the top of your screen. Hover, and it opens into everything you need.</p>
+      <div class="actions center reveal" style="--i:3">
+        <a class="btn btn-light" href="https://apps.microsoft.com/detail/9NPP7XF5Q45S" target="_blank" rel="noopener">Get it free on Microsoft Store <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
+        <a class="btn btn-night" href="pill-land/">The full Pill Land page</a>
+      </div>
+      <p class="pl-meta reveal" style="--i:4">Windows 10 and 11. Free during launch. No account, no ads, no tracking. Version 3.0.3.</p>
+    </div>
+
+    <div class="wrap-wide">
+      <figure class="pl-shot" id="plShot">
+        <img src="assets/work/pill/crop-island-1600.webp" srcset="assets/work/pill/crop-island-900.webp 900w, assets/work/pill/crop-island-1600.webp 1600w" sizes="(min-width: 1300px) 1280px, 92vw" alt="Pill Land open at the top of a Windows desktop, showing music, a focus timer and today's date" width="1600" height="648" decoding="async">
+      </figure>
+    </div>
+
+    <div class="wrap tour" id="tour">
+      <div class="tour-steps">
+        <article class="step is-on" data-shot="0">
+          <h3>The pill</h3>
+          <p>Your music, focus timer, next meeting and battery, in one small pill. Hover and it opens up.</p>
+          <figure class="step-shot"><img src="assets/work/pill/island-960.webp" alt="Pill Land's Dynamic Island with music controls and a timer" width="960" height="540" loading="lazy" decoding="async"></figure>
+        </article>
+        <article class="step" data-shot="1">
+          <h3>Control Center</h3>
+          <p>Brightness, volume, Wi-Fi, Bluetooth and Night Light in one place. No digging through Settings.</p>
+          <figure class="step-shot"><img src="assets/work/pill/control-960.webp" alt="Pill Land Control Center with sliders and quick toggles" width="960" height="540" loading="lazy" decoding="async"></figure>
+        </article>
+        <article class="step" data-shot="2">
+          <h3>Focus</h3>
+          <p>Set a timer and get a calm full screen view. Focus Shield keeps distracting apps and sites away.</p>
+          <figure class="step-shot"><img src="assets/work/pill/focus-960.webp" alt="Pill Land full screen focus timer counting down from 25 minutes" width="960" height="540" loading="lazy" decoding="async"></figure>
+        </article>
+        <article class="step" data-shot="3">
+          <h3>Capture and PDF Studio</h3>
+          <p>Record your screen or one window in sharp 4K, with sound. Turn photos into PDFs, join files, pull out pages. All on your PC.</p>
+          <figure class="step-shot"><img src="assets/work/pill/pdf-capture-960.webp" alt="Pill Land PDF Studio and screen capture panels" width="960" height="540" loading="lazy" decoding="async"></figure>
+        </article>
+        <article class="step" data-shot="4">
+          <h3>Planner</h3>
+          <p>Plan today and tomorrow, build habits and keep a short journal. Pin the apps you open most.</p>
+          <figure class="step-shot"><img src="assets/work/pill/planner-960.webp" alt="Pill Land pinned apps and daily planner" width="960" height="540" loading="lazy" decoding="async"></figure>
+        </article>
+        <article class="step" data-shot="5">
+          <h3>Clipboard and File Shelf</h3>
+          <p>Find anything you copied earlier. Park files for a moment, then drop them wherever you need.</p>
+          <figure class="step-shot"><img src="assets/work/pill/clipboard-shelf-960.webp" alt="Pill Land clipboard history and file shelf" width="960" height="540" loading="lazy" decoding="async"></figure>
+        </article>
+        <article class="step" data-shot="6">
+          <h3>Picture in Picture</h3>
+          <p>Float any video over your work and resize it freely.</p>
+          <figure class="step-shot"><img src="assets/work/pill/pip-960.webp" alt="A floating video window next to the Pill Land media card" width="960" height="540" loading="lazy" decoding="async"></figure>
+        </article>
+        <article class="step" data-shot="7">
+          <h3>Phone to PC</h3>
+          <p>Scan a code to send files between your phone and PC, both ways, over Wi-Fi. No cable.</p>
+          <figure class="step-shot"><img src="assets/work/pill/qr-960.webp" alt="Pill Land showing a QR code for sending files to a phone" width="960" height="540" loading="lazy" decoding="async"></figure>
+        </article>
+      </div>
+      <div class="tour-stage" aria-hidden="true">
+        <div class="stage-frame">
+          <img class="is-on" src="assets/work/pill/island-1600.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+          <img src="assets/work/pill/control-1600.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+          <img src="assets/work/pill/focus-1600.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+          <img src="assets/work/pill/pdf-capture-1600.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+          <img src="assets/work/pill/planner-1600.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+          <img src="assets/work/pill/clipboard-shelf-1600.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+          <img src="assets/work/pill/pip-1600.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+          <img src="assets/work/pill/qr-1600.webp" alt="" width="1600" height="900" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap more">
+      <h3 class="more-h reveal">And the rest.</h3>
+      <ul class="more-list reveal" style="--i:1">
+        <li><b>Stopwatch</b> Time anything, right from the pill.</li>
+        <li><b>Start Menu</b> Bring your Start apps in, in one go.</li>
+        <li><b>Live lyrics</b> Control any player and sing along.</li>
+        <li><b>Theater Mode</b> Dim everything else.</li>
+        <li><b>Ambilight</b> A soft glow that matches your video.</li>
+        <li><b>Studio Glass</b> A see-through YouTube player.</li>
+        <li><b>Weather</b> Type your city, see the forecast.</li>
+        <li><b>Desktop Widgets</b> Clock, weather, battery, tasks.</li>
+        <li><b>Themes</b> 10 hand-made looks, glass or solid.</li>
+        <li><b>Eye Care</b> Warmer colours and a study mode.</li>
+        <li><b>Notifications</b> Neat, and out of your way.</li>
+        <li><b>Clean taskbar</b> One tap to see-through.</li>
+        <li><b>Search settings</b> Find any option by typing.</li>
+        <li><b>Bug reports</b> A screenshot or clip in a few clicks.</li>
+      </ul>
+      <p class="pl-phase reveal">Pill Land is phase one of the <em class="v">Vedrino</em> project, made by Minimal Studio Lab.</p>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section class="compare" id="compare" aria-labelledby="cmp-h">
+    <div class="wrap">
+      <p class="chap reveal">How it stacks up</p>
+      <h2 id="cmp-h" class="sec-h reveal">More in one free app.</h2>
+      <p class="body reveal cmp-intro">Pill Land next to six paid apps on the Microsoft Store. Their side comes only from what each Store listing says.</p>
+
+      <div class="cmp-charts">
+        <figure class="chart reveal" aria-labelledby="c1-cap">
+          <figcaption id="c1-cap" class="chart-cap">Features from the list below, out of 13</figcaption>
+          <ul class="bars" id="barsFeatures">
+            <li style="--v:13"><span class="lab">Pill Land</span><span class="track"><span class="fill fill-pl"></span></span><span class="val">13</span></li>
+            <li style="--v:8"><span class="lab">NotchPixel</span><span class="track"><span class="fill"></span></span><span class="val">8</span></li>
+            <li style="--v:7"><span class="lab">Notchify</span><span class="track"><span class="fill"></span></span><span class="val">7</span></li>
+            <li style="--v:3"><span class="lab">Loommy</span><span class="track"><span class="fill"></span></span><span class="val">3</span></li>
+            <li style="--v:1"><span class="lab">Screen Annotator Pro</span><span class="track"><span class="fill"></span></span><span class="val">1</span></li>
+            <li style="--v:1"><span class="lab">Jot! Clipboard</span><span class="track"><span class="fill"></span></span><span class="val">1</span></li>
+            <li style="--v:1"><span class="lab">TimeFence</span><span class="track"><span class="fill"></span></span><span class="val">1</span></li>
+          </ul>
+        </figure>
+        <figure class="chart reveal" style="--i:1" aria-labelledby="c2-cap">
+          <figcaption id="c2-cap" class="chart-cap">Price on the US Microsoft Store</figcaption>
+          <ul class="bars bars-price" style="--max:13.99">
+            <li style="--v:0"><span class="lab">Pill Land</span><span class="track"><span class="fill fill-pl"></span></span><span class="val">Free</span></li>
+            <li style="--v:2.99"><span class="lab">Screen Annotator Pro</span><span class="track"><span class="fill"></span></span><span class="val">$2.99</span></li>
+            <li style="--v:3.49"><span class="lab">Notchify</span><span class="track"><span class="fill"></span></span><span class="val">$3.49</span></li>
+            <li style="--v:4.19"><span class="lab">TimeFence</span><span class="track"><span class="fill"></span></span><span class="val">$4.19</span></li>
+            <li style="--v:4.99"><span class="lab">Jot! Clipboard</span><span class="track"><span class="fill"></span></span><span class="val">$4.99</span></li>
+            <li style="--v:9.99"><span class="lab">NotchPixel</span><span class="track"><span class="fill"></span></span><span class="val">$9.99</span></li>
+            <li style="--v:13.99"><span class="lab">Loommy</span><span class="track"><span class="fill"></span></span><span class="val">$13.99</span></li>
+          </ul>
+          <p class="chart-note">All six together: $39.64. TimeFence was on sale from $6.99.</p>
+        </figure>
+      </div>
+
+      <div class="matrix-wrap reveal" tabindex="0" role="region" aria-labelledby="mx-cap">
+        <table class="matrix">
+          <caption id="mx-cap">Feature by feature. Yes means the Store listing says so. Not stated means the listing doesn't say it, not that the app can't.</caption>
+          <thead>
+            <tr><th scope="col">Feature</th><th scope="col" class="col-pl">Pill Land</th><th scope="col">NotchPixel</th><th scope="col">Notchify</th><th scope="col">Loommy</th><th scope="col">Screen Annotator Pro</th><th scope="col">Jot! Clipboard</th><th scope="col">TimeFence</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Live pill at the top of the screen</th><td class="col-pl y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes, at the screen edge</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td></tr>
+            <tr><th scope="row">Control Center: brightness, volume, Wi-Fi, Bluetooth, Night Light</th><td class="col-pl y">Yes</td><td class="y">Yes</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td></tr>
+            <tr><th scope="row">Focus timer</th><td class="col-pl y">Yes, full screen</td><td class="y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="y">Yes</td></tr>
+            <tr><th scope="row">Blocks distracting apps and sites</th><td class="col-pl y">Yes, a Pro feature</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td></tr>
+            <tr><th scope="row">Screen recording</th><td class="col-pl y">Yes, 4K with sound</td><td class="y">Yes</td><td class="y">Yes</td><td class="n">Not stated</td><td class="y">Yes</td><td class="n">Not stated</td><td class="n">Not stated</td></tr>
+            <tr><th scope="row">PDF tools</th><td class="col-pl y">Yes</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td></tr>
+            <tr><th scope="row">Planner with tasks</th><td class="col-pl y">Yes, habits and journal</td><td class="p">Events and reminders</td><td class="y">Yes, tasks</td><td class="y">Yes, tasks and events</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td></tr>
+            <tr><th scope="row">Clipboard history</th><td class="col-pl y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="y">Yes</td><td class="n">Not stated</td></tr>
+            <tr><th scope="row">File shelf</th><td class="col-pl y">Yes</td><td class="y">Yes</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td></tr>
+            <tr><th scope="row">Phone and PC file transfer by QR</th><td class="col-pl y">Yes, both ways</td><td class="y">Yes</td><td class="y">Yes</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td></tr>
+            <tr><th scope="row">Desktop widgets</th><td class="col-pl y">Yes</td><td class="n">Not stated</td><td class="p">In its top panel</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td></tr>
+            <tr><th scope="row">Picture in Picture video</th><td class="col-pl y">Yes</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td></tr>
+            <tr><th scope="row">Music controls with live lyrics</th><td class="col-pl y">Yes</td><td class="y">Yes</td><td class="y">Yes</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td><td class="n">Not stated</td></tr>
+            <tr class="price-row"><th scope="row">Price, US store</th><td class="col-pl">Free during launch</td><td>$9.99</td><td>$3.49</td><td>$13.99</td><td>$2.99</td><td>$4.99</td><td>$4.19</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="cmp-foot">Bar chart counts Yes only. Partial answers count as zero.</p>
+
+      <details class="sources reveal">
+        <summary>Sources, checked 2 December 2026</summary>
+        <p>Each app's own Microsoft Store page, US store, English. Pill Land's column comes from its own feature list and <a href="https://apps.microsoft.com/detail/9NPP7XF5Q45S" target="_blank" rel="noopener">Store page</a>. Prices change and differ by country.</p>
+        <ul>
+          <li><a href="https://apps.microsoft.com/detail/9MXCRL0XBGPH" target="_blank" rel="noopener">NotchPixel</a>, KORE INDUSTRIES</li>
+          <li><a href="https://apps.microsoft.com/detail/9P0JFN5L96VH" target="_blank" rel="noopener">Notchify</a>, Kingpindev</li>
+          <li><a href="https://apps.microsoft.com/detail/9P567TB0K6T9" target="_blank" rel="noopener">Loommy</a>, Evgenii Korunov</li>
+          <li><a href="https://apps.microsoft.com/detail/9NS87MQB29C7" target="_blank" rel="noopener">Screen Annotator Pro</a>, Casultra</li>
+          <li><a href="https://apps.microsoft.com/detail/9N1B4FVLML5Q" target="_blank" rel="noopener">Jot! Clipboard</a>, ClingNote</li>
+          <li><a href="https://apps.microsoft.com/detail/9PCRWPKVV9MN" target="_blank" rel="noopener">TimeFence</a>, Automata Labs</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+
+  <!-- 03 VEDRINO -->
+  <section class="ved" id="vedrino" aria-labelledby="ved-h">
+    <div class="wrap ved-grid">
+      <div class="ved-copy">
+        <p class="chap reveal">03 <span>What's next</span></p>
+        <h2 id="ved-h" class="proj-name ved-name reveal"><img src="assets/work/vedrino/icon-160.webp" alt="" width="56" height="56"><em class="v">Vedrino</em></h2>
+        <p class="proj-line reveal">A calm focus app for students. On Android.</p>
+        <p class="body reveal">Pill Land brought focus to the desktop. <em class="v">Vedrino</em> brings it to your phone, where the scrolling actually happens.</p>
+        <ul class="facts reveal">
+          <li><b>Block the short, not the app.</b> Shorts and Reels stop. The rest of YouTube and Instagram stays.</li>
+          <li><b>Timers without buttons.</b> Stopwatch, timer, pomodoro and clock, full screen.</li>
+          <li><b>Friends, quietly.</b> Chat, calls, voice notes and photos, built in.</li>
+        </ul>
+        <dl class="when reveal">
+          <div><dt>Beta</dt><dd>December 2026</dd></div>
+          <div><dt>Launch</dt><dd>Jan to Feb 2027</dd></div>
+        </dl>
+        <div class="actions reveal">
+          <a class="btn btn-solid" href="#try">Try the beta</a>
+          <a class="btn btn-ghost" href="https://vedrino.website" target="_blank" rel="noopener">vedrino.website</a>
+        </div>
+      </div>
+      <div class="ved-phones reveal" style="--i:1">
+        <figure class="phone v1"><img src="assets/work/vedrino/home-540.webp" alt="Vedrino home screen with a focus orb and a start focus button" width="540" height="1202" loading="lazy" decoding="async"></figure>
+        <figure class="phone v2"><img src="assets/work/vedrino/study-540.webp" alt="Vedrino study timer running at 55 minutes" width="540" height="1202" loading="lazy" decoding="async"></figure>
+        <figure class="phone v3"><img src="assets/work/vedrino/plan-540.webp" alt="Vedrino plan screen with a week strip and a timeline" width="540" height="1202" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+
+    <div class="wrap try" id="try">
+      <div class="try-copy reveal">
+        <h3 class="try-h">Try it. Tell me what's wrong.</h3>
+        <p class="body"><em class="v">Vedrino</em> is in testing on Android. Ask for an invite, or send what you'd change. I read every note.</p>
+      </div>
+      <!-- PLACEHOLDER: feedback destination not wired yet. Set data-endpoint and action once Alok picks a service. -->
+      <form class="try-form reveal" id="tryForm" style="--i:1" action="#FEEDBACK_ENDPOINT_PLACEHOLDER" method="post" data-endpoint="" novalidate>
+        <div class="seg" role="radiogroup" aria-label="What would you like to do?">
+          <label><input type="radio" name="kind" value="beta" checked><span>Join the beta</span></label>
+          <label><input type="radio" name="kind" value="feedback"><span>Send feedback</span></label>
+        </div>
+        <div class="field">
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+        </div>
+        <div class="field">
+          <label for="f-phone">Phone <span class="opt">optional</span></label>
+          <input id="f-phone" name="device" type="text" autocomplete="off" placeholder="Pixel 8, Galaxy A54...">
+        </div>
+        <div class="field">
+          <label for="f-msg">Note <span class="opt">optional</span></label>
+          <textarea id="f-msg" name="message" rows="3" placeholder="What would make it better for you?"></textarea>
+        </div>
+        <button class="btn btn-solid" type="submit">Send <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <p class="form-draft">Draft: this form isn't connected yet.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ALSO MADE -->
+  <section class="also" aria-labelledby="also-h">
+    <div class="wrap also-row reveal">
+      <h2 id="also-h" class="also-k">Also made</h2>
+      <div class="also-item">
+        <img src="assets/pixelfixo-logo.webp?v=1" alt="" width="48" height="48" loading="lazy">
+        <div>
+          <h3>Pixelfixo</h3>
+          <p>Makes blurry photos sharp again, right on your phone. 2x, 3x or 4x, offline, natural colours. No ads, no account, no limits.</p>
+          <p class="also-links"><a class="tlink" href="https://github.com/Alokxyz1112/pixelfixo/releases/tag/v1.0.1" target="_blank" rel="noopener">Download APK</a><a class="tlink" href="https://github.com/Alokxyz1112/pixelfixo" target="_blank" rel="noopener">Source</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about" aria-labelledby="about-h">
+    <div class="wrap about-grid">
+      <figure class="about-pic reveal"><img src="assets/work/alok-640.webp" alt="Portrait of Alok in a light shirt and glasses" width="640" height="640" loading="lazy" decoding="async"></figure>
+      <div class="about-copy">
+        <h2 id="about-h" class="sec-h reveal">About me</h2>
+        <p class="big reveal">I like turning ideas into things people actually use.</p>
+        <p class="body reveal">I'm in my third year of B.Tech, but the product side is what keeps me going. The design, the code and the debugging are all me.</p>
+        <p class="body reveal">Next up is a healthcare startup. If you understand how hospital partnerships work, or you're a developer strong on both backend and frontend who loves tricky problems, <a class="tlink" href="mailto:Alok920037@gmail.com">I'd love to talk</a>.</p>
+        <p class="tools reveal"><span>Tools I use</span> Flutter, Dart, Python, JavaScript, Android, Git</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 id="contact-h" class="contact-h reveal">Let's talk.</h2>
+      <p class="contact-mail reveal" style="--i:1">
+        <a class="mail" href="mailto:Alok920037@gmail.com">Alok920037@gmail.com</a>
+        <button class="copy" type="button" data-copy="Alok920037@gmail.com" aria-label="Copy email address"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span class="copy-t">Copy</span></button>
+      </p>
+      <ul class="elsewhere reveal" style="--i:2">
+        <li><a class="tlink" href="https://www.linkedin.com/in/yadav-alok-0112b1311" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a class="tlink" href="https://github.com/Alokxyz1112" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a class="tlink" href="cv/">CV</a></li>
+        <li><a class="tlink" href="cv/Yadav-Alok-CV.pdf" download="Yadav-Alok-CV.pdf">Download CV</a></li>
+      </ul>
+    </div>
   </section>
 </main>
-<footer><div class="icons" id="footIcons"></div><p>© <span id="yr"></span> <span id="footName"></span>. Made by hand. <a href="cv/" style="color:var(--red)">CV</a> · <a class="fdl" href="cv/Yadav-Alok-CV.pdf" download="Yadav-Alok-CV.pdf">Download CV</a></p></footer>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>&copy; <span id="yr">2026</span> Yadav Alok. Made by hand.</p>
+    <a class="tlink" href="#top">Back to top</a>
+  </div>
+</footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-<script src="config.js?v=25"></script>
-<script src="main.js?v=29"></script>
-<script src="fx.js?v=27" defer></script>
+<script src="assets/js/site.js?v=1" defer></script>
 </body>
 </html>
