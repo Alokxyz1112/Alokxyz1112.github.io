@@ -254,3 +254,15 @@ html.js .term.is-in .term-body li{opacity:1;transform:none}
 .release,.tabs{border-color:var(--hair-2)}
 @media (max-width:1099px){.f-wide .f-copy,.f-plan .f-copy,.f-set .f-copy,.f-wide .f-shot,.f-plan .f-shot,.f-set .f-shot,.f-focus .f-copy,.f-focus .f-shot,.th-copy,.th-shot{grid-column:1/-1;grid-row:auto}.pair{grid-column:1/-1}}
 @media (max-width:620px){.strip{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- v7: charcoal page, screenshots on the app's own desktop ---------- */
+.feature .f-shot.shot-frame,.hero-shot .shot-frame,.th-shot .shot-frame{border-radius:26px}
+.f-shot.shot-frame{background:#0b0907 var(--hx-wall) center top/cover no-repeat;border-color:rgba(255,190,120,.13)}
+.stage.isle{background:#0b0907 var(--hx-wall) center/cover no-repeat;border-color:rgba(255,190,120,.13);border-radius:26px;overflow:hidden;box-shadow:inset 0 0 80px 6px rgba(9,7,5,.55),0 46px 80px -52px #000}
+.hero-shot .shot-frame,.th-shot .shot-frame{box-shadow:inset 0 1px 0 rgba(255,225,190,.06),0 0 0 1px rgba(0,0,0,.55),0 50px 90px -50px #000,0 30px 100px -70px rgba(255,150,60,.4)}
+.lit-logo::before{background:radial-gradient(closest-side,rgba(255,196,140,.22),rgba(255,170,100,.07) 52%,transparent 72%)}
+.term{background:#0f0d0a;border-color:rgba(255,190,120,.16)}
+.term-bar{background:rgba(255,255,255,.03)}
+.spill{background:linear-gradient(#1b1812,#080706 60%);border-color:rgba(255,190,120,.3)}
+.input{background:var(--bg-2)}
+.themes,.input{border-top-color:rgba(255,190,120,.1)}

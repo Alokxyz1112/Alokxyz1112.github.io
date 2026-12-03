@@ -22,7 +22,7 @@
 <link rel="preload" href="../assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/base.css?v=3">
 <link rel="stylesheet" href="../assets/css/dock.css?v=1">
-<link rel="stylesheet" href="../assets/css/cv.css?v=3">
+<link rel="stylesheet" href="../assets/css/cv.css?v=5">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -36,10 +36,11 @@
         <li><a href="../pill-land/"><span class="k">02</span><span>Pill Land</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
         <li><a href="#work"><span class="k">03</span><span>Work</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
         <li><a href="#oss"><span class="k">04</span><span>Open source</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
-        <li><a href="#education"><span class="k">05</span><span>Education</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
-        <li><a href="#achievements"><span class="k">06</span><span>Achievements</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
-        <li><a href="#skills"><span class="k">07</span><span>Skills</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
-        <li><a href="Yadav-Alok-CV.pdf"><span class="k">08</span><span>Download PDF</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
+        <li><a href="#projects"><span class="k">05</span><span>Projects</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
+        <li><a href="#education"><span class="k">06</span><span>Education</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
+        <li><a href="#achievements"><span class="k">07</span><span>Achievements</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
+        <li><a href="#skills"><span class="k">08</span><span>Skills</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
+        <li><a href="Yadav-Alok-CV.pdf"><span class="k">09</span><span>Download PDF</span><svg class="go" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a></li>
     </ul>
     <p class="sep" aria-hidden="true"></p>
     <button class="dock-hint" id="dockHint" type="button"><span>Quick launcher</span><span><kbd>Ctrl</kbd><kbd>Alt</kbd><kbd>Space</kbd></span></button>
@@ -55,32 +56,57 @@
 
 <main id="main" class="cv">
   <header class="cv-head" id="top" data-dock="logo|Curriculum vitae|Yadav Alok">
-    <p class="cv-kicker mono reveal">Curriculum vitae</p>
-    <h1 class="cv-name reveal" style="--i:1">Yadav Alok</h1>
-    <p class="cv-role reveal" style="--i:2">Independent developer. I design, build and ship my own apps, solo.</p>
-    <ul class="cv-links reveal" style="--i:3">
-      <li><a class="chip" href="mailto:Alok920037@gmail.com">Alok920037@gmail.com</a></li>
-      <li><a class="chip" href="https://github.com/Alokxyz1112" target="_blank" rel="noopener">github.com/Alokxyz1112</a></li>
-      <li><a class="chip" href="https://alokxyz1112.github.io" target="_blank" rel="noopener">alokxyz1112.github.io</a></li>
-      <li><a class="chip" href="https://www.linkedin.com/in/yadav-alok-0112b1311" target="_blank" rel="noopener">LinkedIn</a></li>
-    </ul>
-    <div class="actions reveal" style="--i:4">
-      <a class="btn btn-solid" href="Yadav-Alok-CV.pdf" download="Yadav-Alok-CV.pdf">Download PDF <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
-      <a class="btn btn-ghost" href="mailto:Alok920037@gmail.com">Email me</a>
+    <div class="cv-id">
+      <div class="cv-pic reveal"><img src="../assets/avatar-small.jpg?v=1" alt="Yadav Alok" width="168" height="168" fetchpriority="high"></div>
+      <div>
+        <p class="cv-kicker mono reveal">Curriculum vitae</p>
+        <h1 class="cv-name reveal" style="--i:1">Yadav Alok</h1>
+        <p class="cv-role reveal" style="--i:2">Building apps and a healthcare startup. Independent developer at Minimal Studio Lab. I design, build and ship my own apps, solo.</p>
+      </div>
     </div>
+    <p class="cv-mail reveal" style="--i:3"><a class="mono" href="mailto:Alok920037@gmail.com">Alok920037@gmail.com</a></p>
+    <div class="actions cv-actions reveal" style="--i:4">
+      <a class="btn btn-solid" href="Yadav-Alok-CV.pdf" download="Yadav-Alok-CV.pdf">Download PDF <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
+      <a class="btn btn-ghost" href="mailto:Alok920037@gmail.com"><img class="bico" src="../assets/logos/gmail.svg?v=1" alt="" width="18" height="18">Email</a>
+      <a class="btn btn-ghost" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=Alok920037@gmail.com" target="_blank" rel="noopener">Open in Gmail</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/yadav-alok-0112b1311" target="_blank" rel="noopener"><img class="bico" src="../assets/logos/linkedin.svg?v=1" alt="" width="18" height="18">LinkedIn</a>
+      <a class="btn btn-ghost" href="https://github.com/Alokxyz1112" target="_blank" rel="noopener"><img class="bico" src="../assets/logos/github.svg?v=1" alt="" width="18" height="18">GitHub</a>
+      <a class="btn btn-ghost" href="https://alokxyz1112.github.io" target="_blank" rel="noopener">Portfolio</a>
+    </div>
+    <p class="cv-print mono">Alok920037@gmail.com | linkedin.com/in/yadav-alok-0112b1311 | github.com/Alokxyz1112 | alokxyz1112.github.io</p>
   </header>
 
   <div class="cv-body">
     <nav class="cv-index" aria-label="CV sections">
-      <a href="#profile">Profile</a><a href="#work">Work</a><a href="#oss">Open source</a><a href="#education">Education</a><a href="#training">Training</a><a href="#achievements">Achievements</a><a href="#skills">Skills</a>
+      <a href="#profile">Profile</a><a href="#work">Work</a><a href="#oss">Open source</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#training">Training</a><a href="#achievements">Achievements</a><a href="#skills">Skills</a>
     </nav>
     <div class="cv-main">
 
       <section class="cv-sec" id="profile" aria-labelledby="profile-h" data-dock="logo|Profile|Yadav Alok">
         <h2 id="profile-h" class="cv-h reveal">Profile</h2>
         <div class="cv-prose reveal">
-          <p>I like turning ideas into things people actually use. I work under Minimal Studio Lab, solo and self-funded. The design, the code, the releases and the debugging are all me.</p>
-          <p>Next up is a healthcare startup, and I'm looking for people. If you understand how hospital partnerships work, or you're a developer strong on both backend and frontend, <a class="tlink" href="mailto:Alok920037@gmail.com">I'd love to talk</a>.</p>
+          <p>I'm Alok, and I like turning ideas into things people actually use. I work under Minimal Studio Lab, solo and self-funded. The design, the code, the releases and the debugging are all me. Right now a lot of my time goes into a bigger project I can't name just yet, so you'll have to wait for that one.</p>
+          <p>Next up is a healthcare startup, and I'm looking for people. If you understand how hospital partnerships work and how a new team can get in the door, I'd love to talk. Same if you're a developer who's strong on both backend and frontend and loves solving tricky problems. <a class="tlink" href="mailto:Alok920037@gmail.com">Drop me an email</a>.</p>
+          <p>Hobee is an older project of mine. I'd put it on pause, but I've just published it. It still has a few small bugs, and with <a class="tlink" href="https://github.com/Alokxyz1112/hobee" target="_blank" rel="noopener">support on GitHub</a> I'll keep fixing and improving it. I'm in my third year of B.Tech, but the product side is what keeps me going.</p>
+        </div>
+        <dl class="cv-facts reveal">
+          <div><dt>Studio</dt><dd>Minimal Studio Lab, solo and self-funded</dd></div>
+          <div><dt>Shipped</dt><dd>Pill Land for Windows, Hobee for Android</dd></div>
+          <div><dt>In testing</dt><dd><em class="v">Vedrino</em> for Android. Beta December 2026, launch Jan to Feb 2027</dd></div>
+          <div><dt>Studying</dt><dd>B.Tech Biotechnology, third year, ANDUAT</dd></div>
+          <div><dt>Open source</dt><dd>Flutter and Dart documentation fixes, one merged</dd></div>
+        </dl>
+        <div class="cv-li reveal">
+          <div class="cv-li-top"><img class="bico" src="../assets/logos/linkedin.svg?v=1" alt="" width="26" height="26"><span class="mono">LinkedIn</span></div>
+          <div class="cv-li-body">
+            <img class="cv-li-pic" src="../assets/avatar-small.jpg?v=1" alt="Yadav Alok" width="64" height="64" loading="lazy">
+            <div>
+              <p class="cv-li-name">Yadav Alok</p>
+              <p class="cv-li-head">B.Tech Biotechnology &middot; Bioinformatics &amp; Computational Biology</p>
+              <a class="cv-li-url mono" href="https://www.linkedin.com/in/yadav-alok-0112b1311" target="_blank" rel="noopener">linkedin.com/in/yadav-alok-0112b1311</a>
+            </div>
+          </div>
+          <a class="btn btn-li" href="https://www.linkedin.com/in/yadav-alok-0112b1311" target="_blank" rel="noopener">Connect on LinkedIn</a>
         </div>
       </section>
 
@@ -95,7 +121,7 @@
         </article>
         <ol class="cv-apps">
           <li class="cv-app reveal">
-            <img src="../assets/work/pill/amber/logo-192.png" alt="" width="56" height="56">
+            <img src="../assets/work/pill/logo-192.png" alt="" width="56" height="56">
             <div>
               <p class="cv-tag mono">01 / Windows / Shipped</p>
               <h3>Pill Land</h3>
@@ -108,7 +134,7 @@
             <div>
               <p class="cv-tag mono">02 / Android / Shipped</p>
               <h3>Hobee</h3>
-              <p>A cleaner way to read Reddit. Text posts read nicely, and the same post shared in ten places shows up once. No ads, no tracking.</p>
+              <p>A cleaner way to read Reddit. Not just images, text posts read nicely too. Checking someone's profile? If they post the same thing in ten subreddits, Hobee shows it once, so you actually see what they're about. No ads, no tracking.</p>
               <p class="cv-l"><a class="tlink" href="https://github.com/Alokxyz1112/hobee" target="_blank" rel="noopener">GitHub</a><a class="tlink" href="https://github.com/Alokxyz1112/hobee/releases/latest" target="_blank" rel="noopener">Download APK</a></p>
             </div>
           </li>
@@ -136,6 +162,15 @@
         </ul>
       </section>
 
+      <section class="cv-sec" id="projects" aria-labelledby="pr-h" data-dock="logo|Projects|More than the apps">
+        <h2 id="pr-h" class="cv-h reveal">Projects</h2>
+        <div class="cv-proj">
+          <article class="cv-card reveal"><p class="cv-tag mono">In progress</p><h3>Healthcare accessibility initiative</h3><p>A youth-led healthcare accessibility platform I'm building with a small team. Still early.</p></article>
+          <article class="cv-card reveal" style="--i:1"><p class="cv-tag mono">Android &middot; Flutter</p><h3><a class="tlink" href="https://github.com/Alokxyz1112/hobee" target="_blank" rel="noopener">Hobee</a></h3><p>Open on GitHub, with releases for Android. The full write-up is under Work.</p></article>
+          <article class="cv-card reveal" style="--i:2"><p class="cv-tag mono">Python &middot; Bioinformatics</p><h3><a class="tlink" href="https://github.com/Alokxyz1112/biofx_python" target="_blank" rel="noopener">biofx_python</a></h3><p>My fork of the code from Mastering Python for Bioinformatics. It's where I practise.</p></article>
+        </div>
+      </section>
+
       <section class="cv-sec" id="education" aria-labelledby="edu-h" data-dock="cal|Education|ANDUAT, Ayodhya|2028|B">
         <h2 id="edu-h" class="cv-h reveal">Education</h2>
         <article class="cv-row reveal">
@@ -143,7 +178,7 @@
           <div>
             <h3>B.Tech Biotechnology</h3>
             <p class="cv-place">Acharya Narendra Deva University of Agriculture and Technology (ANDUAT), Kumarganj, Ayodhya</p>
-            <p class="cv-sub">Third year. Focus: Bioinformatics and Computational Biology.</p>
+            <p class="cv-sub">Third year. My focus is bioinformatics and computational biology.</p>
           </div>
         </article>
       </section>
@@ -155,19 +190,19 @@
           <div>
             <h3>Bioinformatics for Beginners: Tools, Databases and Applications</h3>
             <p class="cv-place">ICAR National Bureau of Fish Genetic Resources (NBFGR), Lucknow</p>
-            <p class="cv-sub">A 10 day course on bioinformatics tools and biological databases, and how they get used in real research. Certificate awarded on completion.</p>
+            <ul class="cv-bul"><li>10-day training course</li><li>Worked with bioinformatics tools and biological databases, and how they get used in real research</li><li>Certificate awarded on completion</li></ul>
           </div>
         </article>
       </section>
 
       <section class="cv-sec" id="achievements" aria-labelledby="ach-h" data-dock="bolt|Achievements|2025 to 2026|6">
-        <h2 id="ach-h" class="cv-h reveal">Achievements</h2>
+        <h2 id="ach-h" class="cv-h reveal">Certifications and achievements</h2>
         <ol class="cv-time reveal">
-          <li><p class="cv-when mono">July 2026</p><div><h3>Bioinformatics training, certificate</h3><p class="cv-place">ICAR-NBFGR, Lucknow</p></div></li>
-          <li><p class="cv-when mono">2026</p><div><h3>Empresario 2026, Master Session</h3><p class="cv-place">E-Cell, IIT Kharagpur</p><p class="cv-sub">Business Model Competition. Master Session participant.</p></div></li>
+          <li><p class="cv-when mono">2026</p><div><h3>Certificate: Bioinformatics for Beginners</h3><p class="cv-place">ICAR NBFGR, Lucknow</p></div></li>
+          <li><p class="cv-when mono">2026</p><div><h3>Empresario Business Model Competition 2026</h3><p class="cv-place">E-Cell, IIT Kharagpur</p><p class="cv-sub">Master Session participant.</p></div></li>
           <li><p class="cv-when mono">Sept 2025</p><div><h3>BIZNOVATOR SproutIT 2025</h3><p class="cv-place">Symbiosis Centre for Information Technology</p><p class="cv-sub">Participant.</p></div></li>
           <li><p class="cv-when mono">Aug 2025</p><div><h3>Tata Imagination Challenge</h3><p class="cv-sub">Participant.</p></div></li>
-          <li><p class="cv-when mono">2025</p><div><h3>LAUNCH X E-Summit 2025, Finalist</h3><p class="cv-place">E-Cell, Jadavpur University</p><p class="cv-sub">Finalist for a healthcare startup idea.</p></div></li>
+          <li><p class="cv-when mono">2025</p><div><h3>LAUNCH X E-Summit 2025 Finalist</h3><p class="cv-place">Jadavpur University E-Cell</p><p class="cv-sub">Finalist for a healthcare startup idea.</p></div></li>
           <li><p class="cv-when mono">Jan 2025</p><div><h3>3030 Eklavya Program</h3><p class="cv-place">IIT Gandhinagar</p><p class="cv-sub">Participant.</p></div></li>
         </ol>
       </section>
@@ -175,7 +210,7 @@
       <section class="cv-sec" id="skills" aria-labelledby="sk-h" data-dock="logo|Skills|Software and product">
         <h2 id="sk-h" class="cv-h reveal">Skills</h2>
         <dl class="cv-skills reveal">
-          <div><dt>Software</dt><dd><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">Android</span><span class="chip">Git</span></dd></div>
+          <div><dt>Software</dt><dd><span class="chip"><img src="../assets/logos/flutter.svg?v=1" alt="" width="14" height="14">Flutter</span><span class="chip"><img src="../assets/logos/dart.svg?v=1" alt="" width="14" height="14">Dart</span><span class="chip"><img src="../assets/logos/python.svg?v=1" alt="" width="14" height="14">Python</span><span class="chip"><img src="../assets/logos/javascript.svg?v=1" alt="" width="14" height="14">JavaScript</span><span class="chip">Android</span><span class="chip"><img src="../assets/logos/git.svg?v=1" alt="" width="14" height="14">Git</span></dd></div>
           <div><dt>Product</dt><dd><span class="chip">Interface design</span><span class="chip">Windows apps</span><span class="chip">Android apps</span><span class="chip">Store releases</span></dd></div>
           <div><dt>Bioinformatics</dt><dd><span class="chip">Sequence analysis</span><span class="chip">Biological databases</span><span class="chip">CATH</span><span class="chip">Structure-based analysis</span></dd></div>
           <div><dt>Professional</dt><dd><span class="chip">Project leadership</span><span class="chip">Pitch decks</span><span class="chip">Strategic planning</span><span class="chip">Teamwork</span></dd></div>

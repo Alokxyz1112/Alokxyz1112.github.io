@@ -280,3 +280,5 @@ html:not(.js) .seg-h,html:not(.js) [data-cap]{display:none}
 .ved-seg button:focus-visible{outline-color:var(--ink)}
 .ved-cap{margin-top:var(--s3);font-size:12px;color:var(--ink-3)}
 @media (max-width:900px){.pl-tabs{flex-direction:column;align-items:flex-start}.seg-h button{padding:7px 12px;font-size:13px}.ved-seg{justify-content:flex-start}}
+.ved-mark{width:72px;height:72px;border-radius:18px;margin-bottom:var(--s5);box-shadow:0 18px 34px -16px rgba(20,19,16,.6)}
+@media (max-width:900px){.ved-mark{width:60px;height:60px;border-radius:15px}}

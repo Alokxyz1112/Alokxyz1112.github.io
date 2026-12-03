@@ -2,12 +2,13 @@
    Warm black-brown backdrop, one amber, island containers with fine amber hairlines
    and the faint hex texture the app draws inside its island. Loaded last on every page. */
 :root:root{
-  --hx-bg:#0b0805; --hx-bg-2:#110c07; --hx-bg-3:#18110a; --hx-bg-4:#21170d;
-  --hx-fg:#f6ecdd; --hx-fg-2:#cdbda6; --hx-fg-3:#9d8c75;
+  --hx-bg:#0d0b09; --hx-bg-2:#12100d; --hx-bg-3:#181510; --hx-bg-4:#201c16;
+  --hx-fg:#f4ede2; --hx-fg-2:#c9bca8; --hx-fg-3:#978a77;
   --hx-amber:#ff9f45; --hx-amber-2:#ffb86e; --hx-amber-deep:#c96f1e;
   --hx-line:rgba(255,159,69,.16); --hx-line-2:rgba(255,159,69,.32); --hx-line-3:rgba(255,159,69,.6);
   --hx-hex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24.25' height='42' viewBox='0 0 24.25 42'%3E%3Cpath d='M12.12 0L24.25 7V21L12.12 28L0 21V7ZM12.12 28V42' fill='none' stroke='%23ff9f45' stroke-opacity='.075' stroke-width='1'/%3E%3C/svg%3E");
-  --hx-island:linear-gradient(180deg,rgba(46,31,16,.72),rgba(17,11,6,.9));
+  --hx-island:linear-gradient(180deg,rgba(31,27,21,.82),rgba(16,14,11,.94));
+  --hx-wall:url("../work/pill/wall-desk.webp");
 
   /* home and CV tokens, remapped */
   --paper:var(--hx-bg); --paper-2:var(--hx-bg-2); --paper-3:var(--hx-bg-4);
@@ -25,12 +26,11 @@
 }
 html{background:var(--hx-bg);color-scheme:dark}
 body{background:transparent!important;color:var(--hx-fg)!important;position:relative}
-/* the wallpaper: warm black, an amber glow low on the left, like the app's desktop */
+/* the page: one flat warm charcoal. A single faint lift at the top, hex texture only near the top edge. */
 body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
-  background:radial-gradient(120% 80% at 0% 100%,rgba(255,140,40,.2),rgba(255,140,40,.05) 40%,transparent 62%),
-             radial-gradient(70% 50% at 100% 0%,rgba(255,159,69,.06),transparent 60%),var(--hx-bg)}
-body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--hx-hex);opacity:.55;
-  -webkit-mask:radial-gradient(90% 70% at 0% 100%,#000,transparent 70%);mask:radial-gradient(90% 70% at 0% 100%,#000,transparent 70%)}
+  background:radial-gradient(70% 38% at 50% 0%,rgba(255,159,69,.045),transparent 70%),var(--hx-bg)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--hx-hex);opacity:.35;
+  -webkit-mask:linear-gradient(#000,transparent 55%);mask:linear-gradient(#000,transparent 55%)}
 ::selection{background:var(--hx-amber);color:#1a0f05}
 :focus-visible{outline-color:var(--hx-amber)!important}
 
@@ -38,8 +38,17 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 .isle{position:relative;border-radius:30px;border:1px solid var(--hx-line-2);background:var(--hx-hex),var(--hx-island);
   box-shadow:inset 0 1px 0 rgba(255,214,170,.06),0 0 0 1px rgba(0,0,0,.6),0 40px 90px -46px rgba(255,140,40,.35)}
 .isle-pad{padding:clamp(18px,2.6vw,32px)}
-.shot-frame{border-radius:18px;overflow:hidden;border:1px solid var(--hx-line);background:#000}
-.shot-frame img{width:100%}
+/* a screenshot is the app on its own desktop: wallpaper behind, soft edge fade, one rounded frame, quiet depth */
+.shot-frame{position:relative;margin:0;isolation:isolate;overflow:hidden;border-radius:26px;
+  border:1px solid rgba(255,190,120,.13);background:#0b0907 var(--hx-wall) center top/cover no-repeat;
+  box-shadow:inset 0 1px 0 rgba(255,225,190,.06),0 0 0 1px rgba(0,0,0,.55),0 46px 80px -52px #000,0 30px 90px -70px rgba(255,150,60,.38)}
+.shot-frame img{display:block;width:100%;height:auto;
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent),linear-gradient(to bottom,transparent,#000 6%,#000 93%,transparent);
+  -webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent),linear-gradient(to bottom,transparent,#000 6%,#000 93%,transparent);mask-composite:intersect}
+.shot-frame::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 70px 6px rgba(9,7,5,.55)}
+.shot-top img{-webkit-mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent),linear-gradient(to bottom,#000 90%,transparent);mask-image:linear-gradient(to right,transparent,#000 5%,#000 95%,transparent),linear-gradient(to bottom,#000 90%,transparent)}
+.shot-full img{-webkit-mask-image:none;mask-image:none}
+.shot-full::after{box-shadow:inset 0 0 60px 0 rgba(9,7,5,.4)}
 
 /* buttons in Honey: amber is the one filled colour */
 .btn-solid,.btn-primary,.btn-light{background:var(--hx-amber)!important;color:#1a0f05!important;border-color:transparent!important}
@@ -68,12 +77,12 @@ html:not(.js) .stack{gap:16px}
 html:not(.js) .seg-h,html:not(.js) [data-cap]{display:none}
 
 /* dock in Honey */
-.dock{--dk-bg:#0d0905;--dk-line:rgba(255,159,69,.34);--dk-fg:#f6ecdd;--dk-fg2:#cdbda6;--dk-fg3:#9d8c75}
-.dock-pill{background:linear-gradient(#1d140b,#0a0704 70%)!important;box-shadow:0 0 0 1px rgba(0,0,0,.7),0 16px 34px -14px rgba(0,0,0,.8),0 0 30px -12px rgba(255,140,40,.35)!important}
-.dock-panel,.launcher{background:var(--hx-hex),linear-gradient(180deg,#1a1209,#0b0805)!important;border-color:var(--dk-line,rgba(255,159,69,.34))!important}
+.dock{--dk-bg:#0d0b09;--dk-line:rgba(255,159,69,.34);--dk-fg:#f6ecdd;--dk-fg2:#cdbda6;--dk-fg3:#9d8c75}
+.dock-pill{background:linear-gradient(#1c1812,#0a0907 70%)!important;box-shadow:0 0 0 1px rgba(0,0,0,.7),0 16px 34px -14px rgba(0,0,0,.8),0 0 30px -12px rgba(255,140,40,.35)!important}
+.dock-panel,.launcher{background:var(--hx-hex),linear-gradient(180deg,#1b1711,#0c0a08)!important;border-color:var(--dk-line,rgba(255,159,69,.34))!important}
 .launcher{border-color:rgba(255,159,69,.34)!important}
 .dock-panel a:hover,.dock-panel a:focus-visible,.dock-hint:hover,.l-list a.is-sel,.l-list a:hover{background:rgba(255,159,69,.1)!important}
-.d-cal{background:#2a1d10!important}
+.d-cal{background:#2a2118!important}
 .l-row,.l-foot{border-color:rgba(255,159,69,.2)!important}
 
 @media (prefers-reduced-motion:reduce){html.js .stack > *{transform:none}}

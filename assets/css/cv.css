@@ -85,3 +85,46 @@ body{font-size:16px}
   html.js .reveal{opacity:1!important;transform:none!important}
   a{color:#111!important}
 }
+
+/* v7: photo, link buttons, LinkedIn card, projects, facts */
+.cv-id{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,3.4vw,44px);align-items:center}
+.cv-pic{width:clamp(110px,14vw,168px);aspect-ratio:1;border-radius:50%;overflow:hidden;border:1px solid var(--night-rule-2);box-shadow:0 0 0 6px rgba(255,255,255,.04),0 30px 50px -24px #000}
+.cv-pic img{width:100%;height:100%;object-fit:cover;display:block}
+.cv-id .cv-name{margin-top:var(--s3)}
+.cv-mail{margin-top:var(--s5)}
+.cv-mail a{color:var(--night-ink);font-size:15px;border-bottom:1px solid var(--night-rule-2);padding-bottom:2px;text-decoration:none}
+.cv-mail a:hover{border-color:var(--amber)}
+.cv-actions{margin-top:var(--s4)}
+.cv-actions .btn{min-height:42px;padding:0 16px;font-size:15px}
+.bico{display:inline-block;flex:none;border-radius:4px}
+.cv-print{display:none}
+.cv-facts{display:grid;gap:0;margin-top:var(--s6);border-top:1px solid var(--rule)}
+.cv-facts div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:var(--s4);padding:11px 0;border-bottom:1px solid var(--rule)}
+.cv-facts dt{font-size:14px;color:var(--ink-3)}
+.cv-facts dd{color:var(--ink)}
+.cv-li{margin-top:var(--s6);max-width:560px;border:1px solid var(--rule-2);border-radius:24px;background:var(--paper-2);padding:20px 22px;display:grid;gap:16px}
+.cv-li-top{display:flex;align-items:center;gap:10px;font-size:13px;color:#0a66c2}
+.cv-li-body{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:center}
+.cv-li-pic{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid #0a66c2}
+.cv-li-name{font-weight:600;font-size:18px;letter-spacing:-.01em}
+.cv-li-head{color:var(--ink-2);font-size:14px;margin-top:2px}
+.cv-li-url{display:inline-block;margin-top:6px;font-size:12px;color:#0a66c2;text-decoration:none;overflow-wrap:anywhere}
+.btn-li{justify-self:start;background:#0a66c2;color:#fff}
+.btn-li:hover{background:#0b5cad}
+.cv-proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cv-card{padding:20px 22px;border-radius:22px;background:var(--paper-2);border:1px solid var(--rule)}
+.cv-card p{color:var(--ink-2);margin-top:8px;font-size:15px}
+.cv-bul{margin-top:10px;display:grid;gap:6px;color:var(--ink-2);max-width:62ch}
+.cv-bul li{position:relative;padding-left:18px}
+.cv-bul li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:1px;background:var(--amber-ink)}
+.cv-skills .chip img{margin-right:6px;border-radius:2px}
+@media (max-width:860px){.cv-id{grid-template-columns:minmax(0,1fr)}.cv-proj{grid-template-columns:minmax(0,1fr)}.cv-facts div{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media print{
+  .cv-li,.cv-actions,.cv-mail{display:none!important}
+  .cv-print{display:block;margin-top:10px;font-size:11px;color:#333}
+  .cv-pic{width:84px;border-color:#ccc;box-shadow:none}
+  .cv-id{grid-template-columns:auto minmax(0,1fr);gap:16px}
+  .cv-card{background:none;border-color:#ccc;break-inside:avoid;padding:10px 14px}
+  .cv-proj{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cv-facts dd,.cv-facts dt{color:#333}
+}
