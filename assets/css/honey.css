@@ -2,7 +2,8 @@
    Warm black-brown backdrop, one amber, island containers with fine amber hairlines
    and the faint hex texture the app draws inside its island. Loaded last on every page. */
 :root:root{
-  --hx-bg:#0d0b09; --hx-bg-2:#12100d; --hx-bg-3:#181510; --hx-bg-4:#201c16;
+  --hx-bg:#0b0907; --hx-bg-2:#14100b; --hx-bg-3:#1b150e; --hx-bg-4:#241c13;
+  --hx-espresso:#1d130b; --hx-ink:#080706; --hx-green:#3fbf94; --hx-bottle:#0f3b2d;
   --hx-fg:#f4ede2; --hx-fg-2:#c9bca8; --hx-fg-3:#978a77;
   --hx-amber:#ff9f45; --hx-amber-2:#ffb86e; --hx-amber-deep:#c96f1e;
   --hx-line:rgba(255,159,69,.16); --hx-line-2:rgba(255,159,69,.32); --hx-line-3:rgba(255,159,69,.6);
@@ -28,7 +29,10 @@ html{background:var(--hx-bg);color-scheme:dark}
 body{background:transparent!important;color:var(--hx-fg)!important;position:relative}
 /* the page: one flat warm charcoal. A single faint lift at the top, hex texture only near the top edge. */
 body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
-  background:radial-gradient(70% 38% at 50% 0%,rgba(255,159,69,.045),transparent 70%),var(--hx-bg)}
+  background:
+    radial-gradient(58% 46% at 84% -8%,rgba(255,153,64,.24),rgba(255,153,64,.07) 46%,transparent 72%),
+    radial-gradient(46% 40% at -4% 104%,rgba(24,120,88,.34),transparent 70%),
+    linear-gradient(180deg,var(--hx-espresso) 0%,#100b07 38%,var(--hx-ink) 100%)}
 body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--hx-hex);opacity:.35;
   -webkit-mask:linear-gradient(#000,transparent 55%);mask:linear-gradient(#000,transparent 55%)}
 ::selection{background:var(--hx-amber);color:#1a0f05}
@@ -77,7 +81,7 @@ html:not(.js) .stack{gap:16px}
 html:not(.js) .seg-h,html:not(.js) [data-cap]{display:none}
 
 /* dock in Honey */
-.dock{--dk-bg:#0d0b09;--dk-line:rgba(255,159,69,.34);--dk-fg:#f6ecdd;--dk-fg2:#cdbda6;--dk-fg3:#9d8c75}
+.dock{--dk-bg:#0b0907;--dk-line:rgba(255,159,69,.34);--dk-fg:#f6ecdd;--dk-fg2:#cdbda6;--dk-fg3:#9d8c75}
 .dock-pill{background:linear-gradient(#1c1812,#0a0907 70%)!important;box-shadow:0 0 0 1px rgba(0,0,0,.7),0 16px 34px -14px rgba(0,0,0,.8),0 0 30px -12px rgba(255,140,40,.35)!important}
 .dock-panel,.launcher{background:var(--hx-hex),linear-gradient(180deg,#1b1711,#0c0a08)!important;border-color:var(--dk-line,rgba(255,159,69,.34))!important}
 .launcher{border-color:rgba(255,159,69,.34)!important}

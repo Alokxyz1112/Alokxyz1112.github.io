@@ -28,7 +28,7 @@
   $$(".chart .bars li").forEach(function (li, i) { li.style.setProperty("--n", i % 7); });
 
   // Journey spine: the amber line fills as you read, each app lights up when the line reaches it
-  var line = $("#line"), stops = $$(".st", line || document), shot = $("#plShot"), ticking = false;
+  var line = $("#line"), stops = $$(".st", line || document), shot = $("#plShot"), px = $$("[data-px]"), ticking = false;
   function onScroll() {
     ticking = false;
     if (line) {
@@ -39,6 +39,16 @@
         var n = $(".node", s);
         if (n) s.classList.toggle("is-reached", n.getBoundingClientRect().top < mid);
       });
+    }
+    if (px.length && !reduce.matches) {
+      var dk = $("#plDesk"), dr = dk && dk.getBoundingClientRect();
+      if (dr && dr.bottom > -200 && dr.top < innerHeight + 400) {
+        var d = dr.top + dr.height / 2 - innerHeight / 2;
+        px.forEach(function (e) {
+          var v = Math.max(-90, Math.min(90, d * parseFloat(e.getAttribute("data-px"))));
+          e.style.setProperty("--py", v.toFixed(1) + "px");
+        });
+      }
     }
     if (shot && !reduce.matches) {
       var q = shot.getBoundingClientRect();

@@ -266,3 +266,7 @@ html.js .term.is-in .term-body li{opacity:1;transform:none}
 .spill{background:linear-gradient(#1b1812,#080706 60%);border-color:rgba(255,190,120,.3)}
 .input{background:var(--bg-2)}
 .themes,.input{border-top-color:rgba(255,190,120,.1)}
+
+/* ---------- v8: espresso ink page, ember light, a bottle-green echo of the logo ---------- */
+.input{background:rgba(8,6,4,.42)}
+.lit-logo::before{background:radial-gradient(closest-side,rgba(63,191,148,.26),rgba(63,191,148,.08) 46%,rgba(255,159,69,.06) 66%,transparent 76%)}

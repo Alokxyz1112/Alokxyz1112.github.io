@@ -23,7 +23,7 @@
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/base.css?v=3">
 <link rel="stylesheet" href="assets/css/dock.css?v=1">
-<link rel="stylesheet" href="assets/css/site.css?v=6">
+<link rel="stylesheet" href="assets/css/site.css?v=7">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -58,7 +58,7 @@
   <!-- HERO: oversized type, three apps as a tray -->
   <section class="hero" id="top" data-dock="logo|Yadav Alok|Maker, building solo">
     <div class="wrap">
-      <p class="hello reveal"><img src="assets/work/alok-320.webp" alt="" width="40" height="40">Hi, I'm Alok.</p>
+      <p class="hello reveal"><img src="assets/work/alok-320.webp" alt="Alok" width="56" height="56">Hi, I'm Alok.</p>
       <h1 class="mega" id="mega"><span class="ln"><span>Building</span></span><span class="ln"><span>what I <em>wish</em></span></span><span class="ln"><span>existed.</span></span></h1>
       <div class="hero-low">
         <p class="lede reveal" style="--i:3">I design, code and ship my own apps, solo. Pill Land and Hobee are out in the world. <em class="v">Vedrino</em> is in testing.</p>
@@ -86,16 +86,30 @@
           <div class="st-body">
             <p class="st-meta reveal">01 <span>The flagship. Shipped, on Windows.</span></p>
             <div class="pl-panel">
-              <div class="pl-top">
-                <h3 class="pl-name reveal">Pill Land</h3>
-                <div class="pl-side reveal" style="--i:1">
+              <div class="pl-head">
+                <div class="pl-side reveal">
                   <p class="pl-line">A Dynamic Island for Windows.</p>
                   <p class="pl-sub">A live pill at the top of your screen. Hover, and it opens into everything you need.</p>
-                  <div class="actions">
+                </div>
+                <div class="actions reveal" style="--i:1">
                     <a class="btn btn-light" href="https://apps.microsoft.com/detail/9NPP7XF5Q45S" target="_blank" rel="noopener">Get it free on Microsoft Store <svg class="arr" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
                     <a class="btn btn-night" href="pill-land/">The full Pill Land page</a>
                   </div>
+              </div>
+              <h3 class="pl-name pl-mega reveal" data-px="-0.07">Pill Land<span class="pl-dot">.</span></h3>
+              <div class="pl-desk" id="plDesk">
+                <div class="pl-light" aria-hidden="true"></div>
+                <div class="pl-main">
+                  <div class="stack pl-stack" id="plStack" data-caps="Music, a timer, the date and live weather.|Add a task in plain words. Today, next and habits.|Block apps and sites while you work.|Screenshot, snip, record, camera, PDF and phone share.|The countdown, right in the island.">
+                <figure class="shot-frame is-on"><img src="assets/work/pill/v4/island-home-1327.webp" srcset="assets/work/pill/v4/island-home-900.webp 900w, assets/work/pill/v4/island-home-1327.webp 1327w" sizes="(min-width: 1300px) 1000px, 88vw" alt="Pill Land island, Home tab: music controls, a timer, and a date card showing 19 degrees and cloudy" width="1327" height="495" decoding="async"></figure>
+                <figure class="shot-frame"><img src="assets/work/pill/v4/island-planner-1327.webp" srcset="assets/work/pill/v4/island-planner-900.webp 900w, assets/work/pill/v4/island-planner-1327.webp 1327w" sizes="(min-width: 1300px) 1000px, 88vw" alt="Pill Land island, Planner tab with a task box and Today, Next and Habits" width="1327" height="495" loading="lazy" decoding="async"></figure>
+                <figure class="shot-frame"><img src="assets/work/pill/v4/island-shield-1327.webp" srcset="assets/work/pill/v4/island-shield-900.webp 900w, assets/work/pill/v4/island-shield-1327.webp 1327w" sizes="(min-width: 1300px) 1000px, 88vw" alt="Pill Land island, Focus Shield tab listing blocked apps and websites" width="1327" height="495" loading="lazy" decoding="async"></figure>
+                <figure class="shot-frame"><img src="assets/work/pill/v4/island-capture-1327.webp" srcset="assets/work/pill/v4/island-capture-900.webp 900w, assets/work/pill/v4/island-capture-1327.webp 1327w" sizes="(min-width: 1300px) 1000px, 88vw" alt="Pill Land island, Capture tab: screenshot, snip, record, camera, microphone, PDF and quick share" width="1327" height="495" loading="lazy" decoding="async"></figure>
+                <figure class="shot-frame"><img src="assets/work/pill/v4/island-focus-1327.webp" srcset="assets/work/pill/v4/island-focus-900.webp 900w, assets/work/pill/v4/island-focus-1327.webp 1327w" sizes="(min-width: 1300px) 1000px, 88vw" alt="Pill Land island with a running focus ring at 24:58" width="1327" height="495" loading="lazy" decoding="async"></figure>
+              </div>
                 </div>
+                <figure class="pl-float pf-focus" data-px="0.11"><img src="assets/work/pill/v4/fs-focus-900.webp" alt="Pill Land full screen focus mode with a 24:58 countdown" width="900" height="506" loading="lazy" decoding="async"><figcaption class="mono">Full screen focus</figcaption></figure>
+                <figure class="pl-float pf-theme" data-px="0.18"><img src="assets/work/pill/v4/theme-aurora-900.webp" alt="Pill Land island in the Aurora theme" width="900" height="336" loading="lazy" decoding="async"><figcaption class="mono">Six themes</figcaption></figure>
               </div>
               <div class="pl-tabs reveal">
                 <div class="seg-h" role="tablist" aria-label="Pill Land island tabs" data-switch="plStack" data-cap="plCap">
@@ -106,13 +120,6 @@
                   <button role="tab" aria-selected="false" aria-controls="plStack" tabindex="-1">Focus</button>
                 </div>
                 <p class="pl-tabcap mono" id="plCap" aria-live="polite">Music, a timer, the date and live weather.</p>
-              </div>
-              <div class="stack pl-stack" id="plStack" data-caps="Music, a timer, the date and live weather.|Add a task in plain words. Today, next and habits.|Block apps and sites while you work.|Screenshot, snip, record, camera, PDF and phone share.|The countdown, right in the island.">
-                <figure class="shot-frame is-on"><img src="assets/work/pill/v4/island-home-1327.webp" srcset="assets/work/pill/v4/island-home-900.webp 900w, assets/work/pill/v4/island-home-1327.webp 1327w" sizes="(min-width: 1300px) 1000px, 88vw" alt="Pill Land island, Home tab: music controls, a timer, and a date card showing 19 degrees and cloudy" width="1327" height="495" decoding="async"></figure>
-                <figure class="shot-frame"><img src="assets/work/pill/v4/island-planner-1327.webp" srcset="assets/work/pill/v4/island-planner-900.webp 900w, assets/work/pill/v4/island-planner-1327.webp 1327w" sizes="(min-width: 1300px) 1000px, 88vw" alt="Pill Land island, Planner tab with a task box and Today, Next and Habits" width="1327" height="495" loading="lazy" decoding="async"></figure>
-                <figure class="shot-frame"><img src="assets/work/pill/v4/island-shield-1327.webp" srcset="assets/work/pill/v4/island-shield-900.webp 900w, assets/work/pill/v4/island-shield-1327.webp 1327w" sizes="(min-width: 1300px) 1000px, 88vw" alt="Pill Land island, Focus Shield tab listing blocked apps and websites" width="1327" height="495" loading="lazy" decoding="async"></figure>
-                <figure class="shot-frame"><img src="assets/work/pill/v4/island-capture-1327.webp" srcset="assets/work/pill/v4/island-capture-900.webp 900w, assets/work/pill/v4/island-capture-1327.webp 1327w" sizes="(min-width: 1300px) 1000px, 88vw" alt="Pill Land island, Capture tab: screenshot, snip, record, camera, microphone, PDF and quick share" width="1327" height="495" loading="lazy" decoding="async"></figure>
-                <figure class="shot-frame"><img src="assets/work/pill/v4/island-focus-1327.webp" srcset="assets/work/pill/v4/island-focus-900.webp 900w, assets/work/pill/v4/island-focus-1327.webp 1327w" sizes="(min-width: 1300px) 1000px, 88vw" alt="Pill Land island with a running focus ring at 24:58" width="1327" height="495" loading="lazy" decoding="async"></figure>
               </div>
               <p class="pl-meta reveal">Windows 10 and 11. Free during launch. No account, no ads, no tracking. Version 3.0.3. Real 3.0.3 screenshots.</p>
             </div>
@@ -328,6 +335,7 @@
   <section class="contact" id="contact" data-dock="logo|Let's talk|Yadav Alok" aria-labelledby="contact-h">
     <div class="wrap">
       <h2 id="contact-h" class="contact-h reveal">Let's talk.</h2>
+      <div class="contact-id reveal" style="--i:1"><img src="assets/work/alok-320.webp" alt="Alok" width="88" height="88" loading="lazy" decoding="async"><p>Say hello. Ideas, feedback and beta requests are all welcome.</p></div>
       <p class="contact-mail reveal" style="--i:1">
         <a class="mail" href="mailto:Alok920037@gmail.com">Alok920037@gmail.com</a>
         <button class="copy" type="button" data-copy="Alok920037@gmail.com" aria-label="Copy email address"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span class="copy-t">Copy</span></button>
@@ -350,6 +358,6 @@
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="assets/js/dock.js?v=2" defer></script>
-<script src="assets/js/site.js?v=3" defer></script>
+<script src="assets/js/site.js?v=4" defer></script>
 </body>
 </html>

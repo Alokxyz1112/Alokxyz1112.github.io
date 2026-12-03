@@ -282,3 +282,43 @@ html:not(.js) .seg-h,html:not(.js) [data-cap]{display:none}
 @media (max-width:900px){.pl-tabs{flex-direction:column;align-items:flex-start}.seg-h button{padding:7px 12px;font-size:13px}.ved-seg{justify-content:flex-start}}
 .ved-mark{width:72px;height:72px;border-radius:18px;margin-bottom:var(--s5);box-shadow:0 18px 34px -16px rgba(20,19,16,.6)}
 @media (max-width:900px){.ved-mark{width:60px;height:60px;border-radius:15px}}
+
+/* ---------- v8: Pill Land on the home page, a desk with depth ---------- */
+.hello img{width:56px;height:56px;box-shadow:0 0 0 3px var(--paper),0 0 0 4.5px var(--amber);object-fit:cover}
+.hello{gap:16px}
+.pl-panel{--wall:url("../work/pill/wall-desk.webp");--padx:clamp(28px,4.6vw,64px);padding-bottom:clamp(24px,3.4vw,48px)}
+.pl-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--s6);align-items:end}
+.pl-head .actions{margin:0;display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+.pl-mega{pointer-events:none;font-weight:600;font-size:clamp(66px,22.6vw,324px);line-height:.8;letter-spacing:-.07em;font-stretch:82%;margin:clamp(24px,4vw,56px) 0 0 -.045em;position:relative;z-index:4;translate:0 var(--py,0px);white-space:nowrap}
+.pl-dot{color:var(--amber)}
+.pl-desk{position:relative;z-index:2;margin:calc(-1 * clamp(26px,8vw,118px)) calc(-1 * var(--padx)) 0;padding:clamp(70px,11vw,160px) var(--padx) clamp(70px,13vw,190px)}
+.pl-desk::before{content:"";position:absolute;inset:0;z-index:-2;background:#0a0806 var(--wall) center/cover no-repeat;filter:brightness(1.3) saturate(1.05);-webkit-mask-image:linear-gradient(to right,transparent,#000 10%,#000 90%,transparent),linear-gradient(to bottom,transparent,#000 18%,#000 78%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 10%,#000 90%,transparent),linear-gradient(to bottom,transparent,#000 18%,#000 78%,transparent);mask-composite:intersect}
+.pl-light{position:absolute;z-index:-1;left:50%;top:46%;width:96%;aspect-ratio:2/1;translate:-50% -50%;background:radial-gradient(closest-side,rgba(255,159,69,.3),rgba(255,159,69,.08) 60%,transparent 74%);pointer-events:none}
+.pl-main{position:relative;z-index:1;width:min(100%,880px);margin-inline:auto}
+.pl-main::after{content:"";position:absolute;z-index:-1;left:9%;right:9%;bottom:-2%;height:12%;background:#000;filter:blur(26px);opacity:.75}
+.pl-main .pl-stack{margin:0}
+.pl-main .shot-frame{border:0;background:none;box-shadow:none;border-radius:0;overflow:visible}
+.pl-main .shot-frame img{-webkit-mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent),linear-gradient(to bottom,transparent,#000 8%,#000 92%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent),linear-gradient(to bottom,transparent,#000 8%,#000 92%,transparent);mask-composite:intersect}
+.pl-float{position:absolute;z-index:3;margin:0;border-radius:14px;border:1px solid rgba(255,190,120,.3);background:#050403;box-shadow:0 0 0 1px rgba(0,0,0,.7),0 34px 54px -18px rgba(0,0,0,.9),0 0 60px -26px rgba(255,150,60,.5);translate:0 var(--py,0px)}
+.pl-float img{display:block;width:100%;height:auto;border-radius:13px}
+.pl-float figcaption{position:absolute;left:4px;top:-24px;color:var(--amber-ink);font-size:11px;letter-spacing:.04em;text-transform:uppercase}
+.pf-focus{left:var(--padx);bottom:clamp(14px,3.2vw,46px);width:clamp(150px,34%,330px);rotate:-4deg}
+.pf-theme{right:var(--padx);bottom:clamp(4px,1.2vw,20px);width:clamp(160px,37%,360px);rotate:3.2deg}
+.pl-tabs{margin-top:var(--s5)}
+.pl-meta{margin-top:var(--s4)}
+@media (max-width:900px){
+  .pl-head{grid-template-columns:minmax(0,1fr);gap:var(--s4)}
+  .pl-head .actions{justify-content:flex-start}
+}
+@media (max-width:640px){
+  .pl-float figcaption{display:none}
+  .pf-focus{width:40%;bottom:12px}
+  .pf-theme{width:44%;bottom:4px}
+  .pl-desk{padding-bottom:clamp(90px,30vw,150px)}
+}
+@media (prefers-reduced-motion:reduce){.pl-mega,.pl-float{translate:none}}
+
+/* a real photo in the contact block */
+.contact-id{display:flex;align-items:center;gap:var(--s5);margin-top:var(--s7)}
+.contact-id img{width:88px;height:88px;border-radius:50%;object-fit:cover;filter:grayscale(1);box-shadow:0 0 0 3px var(--night),0 0 0 4.5px var(--amber)}
+.contact-id p{color:var(--night-ink-2);max-width:34ch;font-size:16px}
