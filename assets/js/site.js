@@ -61,6 +61,9 @@
   if (reduce.matches) { stops.forEach(function (s) { s.classList.add("is-reached"); }); if (line) line.style.setProperty("--lp", 1); }
   else onScroll();
 
+  // Contribution calendar: start at the latest weeks on narrow screens
+  var heat = $("#heat"); if (heat) heat.scrollLeft = heat.scrollWidth;
+
   // Copy email
   var toast = $("#toast"), tt;
   function say(msg) { toast.textContent = msg; toast.classList.add("is-on"); clearTimeout(tt); tt = setTimeout(function () { toast.classList.remove("is-on"); }, 2000); }

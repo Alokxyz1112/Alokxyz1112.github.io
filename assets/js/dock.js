@@ -131,6 +131,7 @@
     var caps = (stack.getAttribute("data-caps") || "").split("|");
     function show(n, focus) {
       tabs.forEach(function (t, i) { var on = i === n; t.setAttribute("aria-selected", on ? "true" : "false"); t.tabIndex = on ? 0 : -1; if (on && focus) t.focus(); });
+      if (!panes[n].classList.contains("is-on")) stack.classList.add("is-switched");
       panes.forEach(function (p, i) { p.classList.toggle("is-on", i === n); });
       if (cap && caps[n]) cap.textContent = caps[n];
     }
