@@ -361,3 +361,23 @@ i.hm.l1{background:#f5d6a3}i.hm.l2{background:#efb468}i.hm.l3{background:#d98a2b
 html.js .stack.is-switched > .is-on{animation:zb 260ms var(--ease-out) both;transform-origin:50% 50%}
 @media (prefers-reduced-motion:reduce){html.js .stack.is-switched > .is-on{animation:none}}
 @media (min-width:901px){.hero-low{margin-top:var(--s6)}.mega .ln-roll{margin-top:.12em}}
+
+/* ---------- v10: Pill Land on the home page, no panel. The island floats on the paper. ---------- */
+.pl-panel{background:none;color:var(--ink);padding:0;border-radius:0;overflow:visible}
+.pl-panel::before{display:none}
+.pl-sub{color:var(--ink-2)}
+.pl-tabcap,.pl-meta{color:var(--ink-3)}
+.pl-tabs{justify-content:space-between}
+.pl-tabs .ved-seg{margin-top:0;justify-content:flex-start}
+.pl-desk{--padx:1%;margin:calc(-1 * clamp(8px,2.4vw,34px)) 0 0;padding:clamp(40px,6vw,92px) 0 clamp(70px,13vw,190px)}
+.pl-desk::before{inset:-6% -4% 0;z-index:-2;background:radial-gradient(closest-side at 50% 46%,color-mix(in srgb,var(--amber) 34%,transparent),color-mix(in srgb,var(--amber) 10%,transparent) 55%,transparent 78%);filter:none;-webkit-mask-image:none;mask-image:none}
+.pl-light,.pl-main::after{display:none}
+.pl-main{width:min(100%,980px)}
+.shot-float{margin:0}
+.shot-float img{display:block;width:100%;height:auto}
+.pl-main .shot-float img{filter:drop-shadow(0 46px 38px color-mix(in srgb,var(--ink) 36%,transparent)) drop-shadow(0 10px 14px color-mix(in srgb,var(--ink) 22%,transparent))}
+.pl-float{border:0;background:none;box-shadow:none;border-radius:0;overflow:visible}
+.pl-float img{border-radius:0;filter:drop-shadow(0 30px 26px color-mix(in srgb,var(--ink) 40%,transparent)) drop-shadow(0 6px 8px color-mix(in srgb,var(--ink) 26%,transparent))}
+.pf-focus{width:clamp(170px,36%,360px)}
+.pf-theme{width:clamp(170px,36%,360px)}
+.pl-float figcaption{top:-26px}
